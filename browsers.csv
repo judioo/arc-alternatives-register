@@ -44,6 +44,7 @@ Surf,surf,chromium,Chromium (Electron),windows macos linux,Apache-2.0,true,activ
 Swell,swell,gecko,Firefox (Gecko),macos linux,MPL-2.0,true,unknown,,,https://ivantacca.github.io/swell/,https://github.com/ivantacca/swell,
 Tangent,tangent,chromium,Chromium (fork),,,,unknown,,,https://tangent.place/,,
 Tarn,tarn,mixed,"WebKit, Chromium",macos windows linux ios android,GPL-3.0,true,active,alpha,Free,https://tarnbrowser.com/,https://github.com/Quavon-dev/tarn-browser,2026-11-25
+Trailboard,trailboard,chromium,"Chromium (CEF), Rust",linux,Apache-2.0,true,active,,Free,https://ayushkr2003.github.io/trailboard/,https://github.com/AyushKr2003/trailboard,2026-11-30
 Vane,vane,webkit,WebKit,macos,MIT,true,unknown,,,https://vane.so/,https://github.com/notnaki/vane,
 Viola,viola,chromium,Chromium,windows macos linux ios android,,,active,beta,Freemium (Pro €29/month),https://violabrowser.com/,,2026-11-25
 Wren,wren,chromium,"Chromium 158 (Wren Runtime 0.6.1, a native wrapper, not Electron)",macos,MPL-2.0,true,active,beta,Free,https://wrenbrowser.com/,https://github.com/MultiboxLabs/wren-browser,2026-11-26

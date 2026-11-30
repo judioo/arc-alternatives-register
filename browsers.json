@@ -1380,6 +1380,31 @@
     "price": "Free"
   },
   {
+    "name": "Trailboard",
+    "slug": "trailboard",
+    "website": "https://ayushkr2003.github.io/trailboard/",
+    "repository": "https://github.com/AyushKr2003/trailboard",
+    "engine": "chromium",
+    "engine_detail": "Chromium (CEF), Rust",
+    "platforms": [
+      "linux"
+    ],
+    "licence": "Apache-2.0",
+    "open_source": true,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "listed_in": [],
+    "sources": [
+      "https://github.com/AyushKr2003/trailboard",
+      "https://github.com/AyushKr2003/trailboard/releases/tag/v0.3.0",
+      "https://ayushkr2003.github.io/trailboard/",
+      "https://www.reddit.com/r/browsers/comments/1y8hgd9/trailboard_browse_on_a_board_not_in_tabs_early/"
+    ],
+    "checked": "2026-11-30",
+    "notes": "Linux only, on Wayland and X11. Pages are cards on an infinite board instead of tabs, and links open beside the page they came from. Version 0.3.0 was released on 29 November 2026, and its maker calls it an early preview on Reddit."
+  },
+  {
     "name": "Vane",
     "slug": "vane",
     "website": "https://vane.so/",
