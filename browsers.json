@@ -854,6 +854,30 @@
     "price": "Free"
   },
   {
+    "name": "Nez",
+    "slug": "nez",
+    "website": "https://nezbrowser.com/",
+    "repository": null,
+    "engine": "chromium",
+    "engine_detail": "Chromium (ungoogled-chromium)",
+    "platforms": [
+      "windows"
+    ],
+    "licence": null,
+    "open_source": null,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "listed_in": [],
+    "sources": [
+      "https://nezbrowser.com/",
+      "https://github.com/faisalkindi/nez-releases/releases/tag/v157.0.8103.38-r1",
+      "https://www.reddit.com/r/browsers/comments/1x01nly/nez_a_free_windows_browser_with_vertical_tabs/"
+    ],
+    "checked": "2026-12-02",
+    "notes": "Windows 10 and 11, 64-bit only, and its site says there is no Mac or phone version yet. Vertical tabs, Spaces, Essentials, split view, Glance and uBlock Origin built in, and it imports Arc Spaces and pinned tabs. Builds come from GitHub Releases and update themselves. The releases repository holds the website and installers, not source code."
+  },
+  {
     "name": "Nook",
     "slug": "nook",
     "website": "https://browsewithnook.com/",
