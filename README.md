@@ -1,6 +1,6 @@
 # Arc Alternatives Register
 
-An open register of browsers built to carry on from [Arc](https://arc.net), which stops working on 22 December 2026. It lists <!-- count -->56<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
+An open register of browsers built to carry on from [Arc](https://arc.net), which stops working on 22 December 2026. It lists <!-- count -->57<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
 
 It records facts, not opinions. There are no scores or rankings here. Sites that compare browsers can build their own on top of it.
 
@@ -30,6 +30,7 @@ Not sure, or no time for a pull request? [Open an issue](../../issues/new/choose
 | Arcium | Chromium (fork) | macOS | GPL-3.0 | active |  | [dr-baker/Arcium-macOS](https://github.com/dr-baker/Arcium-macOS) |
 | Ardia | Chromium + WebKit | macOS | GPL-3.0 | active | [ardia.dev](https://ardia.dev/) | [ardia-browser/ardia](https://github.com/ardia-browser/ardia) |
 | Argus | WebKit (unconfirmed) | Not stated | Proprietary | unknown | [argusbrowser.io](https://argusbrowser.io/) |  |
+| Arko | Chromium (Electron) | macOS, Windows, Linux | Apache-2.0 WITH Commons-Clause | active | [mistbreak.github.io/arko](https://mistbreak.github.io/arko/) | [MistBreak/arko](https://github.com/MistBreak/arko) |
 | Arx | Chromium (fork) | macOS | GPL-3.0 | active | [arxbrowser.net](https://arxbrowser.net/) | [capturecontext/arx-browser](https://github.com/capturecontext/arx-browser) |
 | Aside | Chromium (fork) | Windows, macOS | Proprietary | active | [aside.com](https://aside.com/) |  |
 | Bay | Chromium 154 (CEF 8037, ungoogled patches) with WebKit for streaming sites | macOS, Windows, Linux | Apache-2.0 | active | [baybrowser.in](https://baybrowser.in/) | [krishkalaria12/bay](https://github.com/krishkalaria12/bay) |
