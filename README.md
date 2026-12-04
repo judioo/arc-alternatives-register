@@ -1,6 +1,6 @@
 # Arc Alternatives Register
 
-An open register of browsers built to carry on from [Arc](https://arc.net), which stops working on 22 December 2026. It lists <!-- count -->56<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
+An open register of browsers built to carry on from [Arc](https://arc.net), which stops working on 22 December 2026. It lists <!-- count -->57<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
 
 It records facts, not opinions. There are no scores or rankings here. Sites that compare browsers can build their own on top of it.
 
@@ -40,6 +40,7 @@ Not sure, or no time for a pull request? [Open an issue](../../issues/new/choose
 | Cra | Chromium (CEF) | macOS, iOS | MIT | active | [crabrowser.app](https://crabrowser.app/) | [VictorKildahl/cra](https://github.com/VictorKildahl/cra) |
 | Crest | Chromium + WebKit | macOS, iOS | MPL-2.0 | active | [crestbrowser.com](https://crestbrowser.com/) | [crest-browser/Crest](https://github.com/crest-browser/Crest) |
 | Darni | Chromium (fork) | macOS | Apache-2.0 | active | [darni.imara.ae](https://darni.imara.ae/) | [judioo/darni](https://github.com/judioo/darni) |
+| Dew | WebKit + Chromium, side by side | macOS, Windows, Linux | Proprietary | active | [dewbrowser.com](https://www.dewbrowser.com/) |  |
 | Dia | Chromium | Windows, macOS | Proprietary | active | [diabrowser.com](https://www.diabrowser.com/) |  |
 | Firn | WebKit | macOS | MPL-2.0 | unknown | [firnbrowser.com](https://firnbrowser.com/) | [dwurgy/firn](https://github.com/dwurgy/firn) |
 | Flecha | Chromium (fork) | macOS | MIT | active | [flecha.dev](https://flecha.dev/) | [lucianodiisouza/flecha-browser](https://github.com/lucianodiisouza/flecha-browser) |
