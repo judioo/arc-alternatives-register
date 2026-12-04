@@ -854,6 +854,32 @@
     "price": "Free"
   },
   {
+    "name": "myArc",
+    "slug": "myarc",
+    "website": "https://myarc.dev/",
+    "repository": "https://github.com/bitbonsai/myarc",
+    "engine": "chromium",
+    "engine_detail": "Chromium",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "licence": "GPL-3.0",
+    "open_source": true,
+    "status": "active",
+    "maturity": "beta",
+    "price": "Free",
+    "listed_in": [],
+    "sources": [
+      "https://myarc.dev/",
+      "https://github.com/bitbonsai/myarc",
+      "https://github.com/bitbonsai/myarc/releases/tag/v2026.12.03.1"
+    ],
+    "checked": "2026-12-04",
+    "notes": "The macOS beta is out, an Apple silicon build. Linux is next and Windows later, and there is no iOS version. Sidebar, Spaces, pinned tabs and a command bar, with no account needed."
+  },
+  {
     "name": "Nook",
     "slug": "nook",
     "website": "https://browsewithnook.com/",
