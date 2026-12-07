@@ -1,6 +1,6 @@
 # Arc Alternatives Register
 
-An open register of browsers built to carry on from [Arc](https://arc.net), which stops working on 22 December 2026. It lists <!-- count -->56<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
+An open register of browsers built to carry on from [Arc](https://arc.net), which stops working on 22 December 2026. It lists <!-- count -->57<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
 
 It records facts, not opinions. There are no scores or rankings here. Sites that compare browsers can build their own on top of it.
 
@@ -61,6 +61,7 @@ Not sure, or no time for a pull request? [Open an issue](../../issues/new/choose
 | Polar | Chromium | Windows, macOS | Unknown | active | [polarbrowser.com](https://polarbrowser.com/) |  |
 | Quo | WebKit | macOS, iOS | MIT | unknown | [quobrowser.com](https://quobrowser.com/) | [razegrowth/Quo](https://github.com/razegrowth/Quo) |
 | Refrax | WebKit (WKWebView) with a Chromium 155 option (ungoogled-chromium) | macOS | GPL-3.0 | active | [kagerou.glass/refrax](https://kagerou.glass/refrax/) | [kageroumado/refrax-browser](https://github.com/kageroumado/refrax-browser) |
+| Ryth Browser | WebKitGTK 4.1 (GTK3, C) | Linux | Unknown | active | [rythamo8055.github.io/ryth-browser](https://rythamo8055.github.io/ryth-browser/) | [Rythamo8055/ryth-browser](https://github.com/Rythamo8055/ryth-browser) |
 | Sailfish | Chromium (fork) | macOS, iOS | Apache-2.0 | active | [sail.fish](https://www.sail.fish/) | [SailfishBrowser/macOS](https://github.com/SailfishBrowser/macOS) |
 | Search | WebKit | macOS, iOS | MIT | unknown | [searchbrowser.app](https://searchbrowser.app/) | [driceroland/Search](https://github.com/driceroland/Search) |
 | SigmaOS | WebKit | macOS | Proprietary | unknown | [sigmaos.com](https://sigmaos.com/) |  |

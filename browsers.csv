@@ -36,6 +36,7 @@ Point,point,webkit,WebKit,macos,,,unknown,,,https://baculinivan-web.github.io/po
 Polar,polar,chromium,Chromium,windows macos,,,active,beta,Freemium,https://polarbrowser.com/,,2026-11-25
 Quo,quo,webkit,WebKit,macos ios,MIT,true,unknown,,,https://quobrowser.com/,https://github.com/razegrowth/Quo,
 Refrax,refrax,mixed,WebKit (WKWebView) with a Chromium 155 option (ungoogled-chromium),macos,GPL-3.0,true,active,beta,Free,https://kagerou.glass/refrax/,https://github.com/kageroumado/refrax-browser,2026-11-26
+Ryth Browser,ryth-browser,webkit,"WebKitGTK 4.1 (GTK3, C)",linux,,false,active,,Free,https://rythamo8055.github.io/ryth-browser/,https://github.com/Rythamo8055/ryth-browser,2026-12-07
 Sailfish,sailfish,chromium,Chromium (fork),macos ios,Apache-2.0,true,active,alpha,Free,https://www.sail.fish/,https://github.com/SailfishBrowser/macOS,2026-11-25
 Search,search,webkit,WebKit,macos ios,MIT,true,unknown,,,https://searchbrowser.app/,https://github.com/driceroland/Search,
 SigmaOS,sigmaos,webkit,WebKit,macos,Proprietary,false,unknown,,,https://sigmaos.com/,,

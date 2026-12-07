@@ -1,0 +1,24 @@
+{
+  "name": "Ryth Browser",
+  "slug": "ryth-browser",
+  "website": "https://rythamo8055.github.io/ryth-browser/",
+  "repository": "https://github.com/Rythamo8055/ryth-browser",
+  "engine": "webkit",
+  "engine_detail": "WebKitGTK 4.1 (GTK3, C)",
+  "platforms": [
+    "linux"
+  ],
+  "licence": null,
+  "open_source": false,
+  "status": "active",
+  "price": "Free",
+  "listed_in": [],
+  "sources": [
+    "https://rythamo8055.github.io/ryth-browser/",
+    "https://github.com/Rythamo8055/ryth-browser",
+    "https://github.com/Rythamo8055/ryth-browser/releases/tag/v1.1.0",
+    "https://www.reddit.com/r/browsers/comments/1yei5by/"
+  ],
+  "checked": "2026-12-07",
+  "notes": "Linux only, with no macOS, Windows or mobile version. The source is public but has no licence file. Vertical tabs, Spaces, split view, ad blocking, reader mode and private tabs, built with AI assistance, as its maker says."
+}
