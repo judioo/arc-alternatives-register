@@ -1,6 +1,6 @@
 # Arc Alternatives Register
 
-An open register of browsers built to carry on from [Arc](https://arc.net), which stops working on 22 December 2026. It lists <!-- count -->56<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
+An open register of browsers built to carry on from [Arc](https://arc.net), which stops working on 22 December 2026. It lists <!-- count -->57<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
 
 It records facts, not opinions. There are no scores or rankings here. Sites that compare browsers can build their own on top of it.
 
@@ -35,6 +35,7 @@ Not sure, or no time for a pull request? [Open an issue](../../issues/new/choose
 | Bay | Chromium 154 (CEF 8037, ungoogled patches) with WebKit for streaming sites | macOS, Windows, Linux | Apache-2.0 | active | [baybrowser.in](https://baybrowser.in/) | [krishkalaria12/bay](https://github.com/krishkalaria12/bay) |
 | Blanc | Chromium (Electron) | Windows, macOS, Linux, iOS | MIT | active | [blanc.day](https://blanc.day/) | [bnfy/blanc](https://github.com/bnfy/blanc) |
 | camber | Chromium (Electron) | Windows, macOS, Linux | GPL-3.0 | active | [yuvrajangadsingh.com/camber](https://www.yuvrajangadsingh.com/camber) | [yuvrajangadsingh/camber](https://github.com/yuvrajangadsingh/camber) |
+| Clair Browser | Chromium (ungoogled-chromium), with a native Swift and AppKit interface | macOS | GPL-3.0 | active | [clairbrowser.com](https://clairbrowser.com/) | [clairbrowser/clair](https://github.com/clairbrowser/clair) |
 | Click | WebKit | macOS | Unknown | unknown | [clickbrowser.app](https://clickbrowser.app/) |  |
 | Compass | Chromium 157 (full Chromium fork) | macOS, Windows, Linux, iOS, Android | BSD-3-Clause | active | [compassbrowser.org](https://compassbrowser.org/) | [Compass-Browser/Compass](https://github.com/Compass-Browser/Compass) |
 | Cra | Chromium (CEF) | macOS, iOS | MIT | active | [crabrowser.app](https://crabrowser.app/) | [VictorKildahl/cra](https://github.com/VictorKildahl/cra) |

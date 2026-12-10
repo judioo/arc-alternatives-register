@@ -10,6 +10,7 @@ Aside,aside,chromium,Chromium (fork),windows macos,Proprietary,false,active,stab
 Bay,bay,mixed,"Chromium 154 (CEF 8037, ungoogled patches) with WebKit for streaming sites",macos windows linux,Apache-2.0,true,active,stable,Free,https://baybrowser.in/,https://github.com/krishkalaria12/bay,2026-11-26
 Blanc,blanc,chromium,Chromium (Electron),windows macos linux ios,MIT,true,active,stable,Free (optional Patron $4/mo or $30/yr),https://blanc.day/,https://github.com/bnfy/blanc,2026-11-25
 camber,camber,chromium,Chromium (Electron),windows macos linux,GPL-3.0,true,active,beta,Free,https://www.yuvrajangadsingh.com/camber,https://github.com/yuvrajangadsingh/camber,2026-11-25
+Clair Browser,clair-browser,chromium,"Chromium (ungoogled-chromium), with a native Swift and AppKit interface",macos,GPL-3.0,true,active,beta,,https://clairbrowser.com/,https://github.com/clairbrowser/clair,2026-12-10
 Click,click,webkit,WebKit,macos,,,unknown,,,https://clickbrowser.app/,,
 Compass,compass,chromium,Chromium 157 (full Chromium fork),macos windows linux ios android,BSD-3-Clause,true,active,stable,Free,https://compassbrowser.org/,https://github.com/Compass-Browser/Compass,2026-11-26
 Cra,cra,chromium,Chromium (CEF),macos ios,MIT,true,active,beta,Free,https://crabrowser.app/,https://github.com/VictorKildahl/cra,2026-11-25
