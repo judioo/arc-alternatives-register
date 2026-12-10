@@ -1,0 +1,25 @@
+{
+  "name": "Clair Browser",
+  "slug": "clair-browser",
+  "website": "https://clairbrowser.com/",
+  "repository": "https://github.com/clairbrowser/clair",
+  "engine": "chromium",
+  "engine_detail": "Chromium (ungoogled-chromium), with a native Swift and AppKit interface",
+  "platforms": [
+    "macos"
+  ],
+  "licence": "GPL-3.0",
+  "open_source": true,
+  "status": "active",
+  "maturity": "beta",
+  "price": null,
+  "listed_in": [],
+  "sources": [
+    "https://clairbrowser.com/",
+    "https://github.com/clairbrowser/clair",
+    "https://github.com/clairbrowser/clair/releases/tag/v0.4.0",
+    "https://www.reddit.com/r/ArcBrowser/comments/1yfztaf/clair_browser_opensource_native_macos_arc/"
+  ],
+  "checked": "2026-12-10",
+  "notes": "Apple silicon only, macOS 15.6 or later. Its FAQ says Clair 1.0 launches in January 2027, with a phone companion app planned after that. The name and artwork are excluded from the GPL."
+}
