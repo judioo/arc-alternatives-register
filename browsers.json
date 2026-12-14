@@ -791,6 +791,33 @@
     "price": "Free"
   },
   {
+    "name": "Melon",
+    "slug": "melon",
+    "website": "https://melon.surf",
+    "repository": "https://github.com/ybouane/melon",
+    "engine": "mixed",
+    "engine_detail": "Chromium (ungoogled-chromium) with a native Swift and AppKit interface on macOS, WebKit on iPhone",
+    "platforms": [
+      "macos",
+      "ios"
+    ],
+    "licence": "Apache-2.0",
+    "open_source": true,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "listed_in": [],
+    "sources": [
+      "https://melon.surf",
+      "https://github.com/ybouane/melon",
+      "https://github.com/ybouane/melon/releases/tag/v158.0.8127.36-0.9.48",
+      "https://apps.apple.com/app/melon-browser/id6841329445",
+      "https://www.reddit.com/r/macapps/comments/1yb1hvb/os_i_built_the_browser_i_wish_arc_had_become/"
+    ],
+    "checked": "2026-12-14",
+    "notes": "Arc-style Spaces, one per project, each holding its tabs with terminals, files, notes and Claude or Codex coding agents, run on the Mac or over SSH. Apple silicon only, macOS 13 or later, no account needed. Melon Mobile for iPhone has been free on the App Store since 3 December 2026 (iOS 26 or later)."
+  },
+  {
     "name": "Meridian",
     "slug": "meridian",
     "website": "https://meridianbrowser.app",

@@ -24,6 +24,7 @@ Helium,helium,chromium,Chromium (fork),windows macos linux,GPL-3.0,true,active,b
 ilo,ilo,chromium,"Chromium 157 (ungoogled-chromium), with WebKit for protected video on Mac",macos windows linux,GPL-3.0-or-later,true,active,beta,Free,https://ilobrowser.com/,https://github.com/MartinPTielemans/ilo,2026-11-26
 Lilo,lilo,webkit,WebKit,macos,MIT,true,unknown,,,https://getlilo.app/,https://github.com/Alexays/Lilo,
 Magnetite,magnetite,chromium,Chromium (CEF),windows macos linux,EUPL-1.2,true,active,alpha,Free,https://magnetitebrowser.org/,https://github.com/magnetite-browser/magnetite,2026-11-25
+Melon,melon,mixed,"Chromium (ungoogled-chromium) with a native Swift and AppKit interface on macOS, WebKit on iPhone",macos ios,Apache-2.0,true,active,,Free,https://melon.surf,https://github.com/ybouane/melon,2026-12-14
 Meridian,meridian,chromium,Chromium (fork),windows macos,MIT,true,active,beta,Free,https://meridianbrowser.app,https://github.com/Undermove/meridian-browser,2026-11-25
 Mise,mise,chromium,Chromium (Electron),windows macos linux,GPL-3.0,true,active,beta,Free,https://rakosn1cek.github.io/Mise-browser,https://github.com/Rakosn1cek/Mise-browser,2026-11-25
 Nook,nook,webkit,WebKit,macos,GPL-3.0,true,unknown,,,https://browsewithnook.com/,https://github.com/nook-browser/Nook,
