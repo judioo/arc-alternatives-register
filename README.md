@@ -1,6 +1,6 @@
 # Arc Alternatives Register
 
-An open register of browsers built to carry on from [Arc](https://arc.net), which stops working on 22 December 2026. It lists <!-- count -->56<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
+An open register of browsers built to carry on from [Arc](https://arc.net), which stops working on 22 December 2026. It lists <!-- count -->57<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
 
 It records facts, not opinions. There are no scores or rankings here. Sites that compare browsers can build their own on top of it.
 
@@ -37,6 +37,7 @@ Not sure, or no time for a pull request? [Open an issue](../../issues/new/choose
 | camber | Chromium (Electron) | Windows, macOS, Linux | GPL-3.0 | active | [yuvrajangadsingh.com/camber](https://www.yuvrajangadsingh.com/camber) | [yuvrajangadsingh/camber](https://github.com/yuvrajangadsingh/camber) |
 | Click | WebKit | macOS | Unknown | unknown | [clickbrowser.app](https://clickbrowser.app/) |  |
 | Compass | Chromium 157 (full Chromium fork) | macOS, Windows, Linux, iOS, Android | BSD-3-Clause | active | [compassbrowser.org](https://compassbrowser.org/) | [Compass-Browser/Compass](https://github.com/Compass-Browser/Compass) |
+| Covenant | Gecko (Firefox ESR) on desktop, GeckoView on Android, WebKit on iOS | macOS, Windows, Linux, iOS, Android | Proprietary | active | [covenantbrowser.com](https://covenantbrowser.com/) |  |
 | Cra | Chromium (CEF) | macOS, iOS | MIT | active | [crabrowser.app](https://crabrowser.app/) | [VictorKildahl/cra](https://github.com/VictorKildahl/cra) |
 | Crest | Chromium + WebKit | macOS, iOS | MPL-2.0 | active | [crestbrowser.com](https://crestbrowser.com/) | [crest-browser/Crest](https://github.com/crest-browser/Crest) |
 | Darni | Chromium (fork) | macOS | Apache-2.0 | active | [darni.imara.ae](https://darni.imara.ae/) | [judioo/darni](https://github.com/judioo/darni) |
