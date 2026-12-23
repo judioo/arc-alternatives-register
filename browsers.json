@@ -472,6 +472,35 @@
     "price": "Free"
   },
   {
+    "name": "Crescent Browser",
+    "slug": "crescent-browser",
+    "website": "https://crescentbrowser.com/",
+    "repository": "https://github.com/Crescent-Browser/crescent-browser",
+    "engine": "mixed",
+    "engine_detail": "Chromium (fork) on macOS, WebKit on iOS and iPadOS",
+    "platforms": [
+      "macos",
+      "ios",
+      "windows",
+      "linux",
+      "android"
+    ],
+    "licence": "MIT",
+    "open_source": true,
+    "status": "active",
+    "price": "Free, sync through your own Hub free, Crescent Cloud $1.99 a month or $19.99 a year as a launch offer, Crescent Cloud Plus $6.99 a month or $69.99 a year",
+    "sources": [
+      "https://crescentbrowser.com/",
+      "https://crescentbrowser.com/pricing.html",
+      "https://github.com/Crescent-Browser/crescent-browser",
+      "https://github.com/Crescent-Browser/crescent-browser/releases/tag/desktop-v0.1.5",
+      "https://github.com/Crescent-Browser/crescent-browser/blob/main/LICENSE",
+      "https://apps.apple.com/us/app/crescent-browser/id6838622148"
+    ],
+    "checked": "2026-12-23",
+    "notes": "macOS v0.1.5 is out for macOS 15.4 or later on Apple silicon, signed and notarised. The iPhone and iPad app (1.1.1, iOS and iPadOS 17 or later, seller Minyu Gao) is on the App Store, and Windows, Linux and Android are listed as coming soon."
+  },
+  {
     "name": "Crest",
     "slug": "crest",
     "website": "https://crestbrowser.com/",

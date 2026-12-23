@@ -1,6 +1,6 @@
 # Arc Alternatives Register
 
-An open register of browsers built to carry on from [Arc](https://arc.net), which stops working on 22 December 2026. It lists <!-- count -->56<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
+An open register of browsers built to carry on from [Arc](https://arc.net), which stops working on 22 December 2026. It lists <!-- count -->57<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
 
 It records facts, not opinions. There are no scores or rankings here. Sites that compare browsers can build their own on top of it.
 
@@ -38,6 +38,7 @@ Not sure, or no time for a pull request? [Open an issue](../../issues/new/choose
 | Click | WebKit | macOS | Unknown | unknown | [clickbrowser.app](https://clickbrowser.app/) |  |
 | Compass | Chromium 157 (full Chromium fork) | macOS, Windows, Linux, iOS, Android | BSD-3-Clause | active | [compassbrowser.org](https://compassbrowser.org/) | [Compass-Browser/Compass](https://github.com/Compass-Browser/Compass) |
 | Cra | Chromium (CEF) | macOS, iOS | MIT | active | [crabrowser.app](https://crabrowser.app/) | [VictorKildahl/cra](https://github.com/VictorKildahl/cra) |
+| Crescent Browser | Chromium (fork) on macOS, WebKit on iOS and iPadOS | macOS, iOS, Windows, Linux, Android | MIT | active | [crescentbrowser.com](https://crescentbrowser.com/) | [Crescent-Browser/crescent-browser](https://github.com/Crescent-Browser/crescent-browser) |
 | Crest | Chromium + WebKit | macOS, iOS | MPL-2.0 | active | [crestbrowser.com](https://crestbrowser.com/) | [crest-browser/Crest](https://github.com/crest-browser/Crest) |
 | Darni | Chromium (fork) | macOS | Apache-2.0 | active | [darni.imara.ae](https://darni.imara.ae/) | [judioo/darni](https://github.com/judioo/darni) |
 | Dia | Chromium | Windows, macOS | Proprietary | active | [diabrowser.com](https://www.diabrowser.com/) |  |
