@@ -877,6 +877,33 @@
     "notes": null
   },
   {
+    "name": "Open Arc",
+    "slug": "open-arc",
+    "website": "https://jaskirat1616.github.io/open-arc/",
+    "repository": "https://github.com/jaskirat1616/open-arc",
+    "engine": "chromium",
+    "engine_detail": "Chromium (Electron)",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "licence": "MIT",
+    "open_source": true,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "sources": [
+      "https://jaskirat1616.github.io/open-arc/",
+      "https://github.com/jaskirat1616/open-arc",
+      "https://github.com/jaskirat1616/open-arc/blob/main/LICENSE",
+      "https://github.com/jaskirat1616/open-arc/blob/main/package.json",
+      "https://github.com/jaskirat1616/open-arc/releases/tag/v1.1.1"
+    ],
+    "checked": "2026-12-24",
+    "notes": "Made by Jaskirat Singh, with an Electron shell around a Next.js and React interface. Open Arc 1.1.1 (24 December 2026) is an early release for Apple silicon Macs, ad hoc signed and not notarised, with 64-bit Windows and Linux downloads too."
+  },
+  {
     "name": "OpenArch",
     "slug": "openarch",
     "website": "https://openarch.app/",
