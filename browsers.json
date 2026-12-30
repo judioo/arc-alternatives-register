@@ -1182,6 +1182,32 @@
     "notes": "Downloads are offered for macOS 13 or later on Apple silicon, Windows 10 or later 64-bit, and Linux x86_64 (Debian, RPM and Arch packages). Browsing is free. Agents get 30 days free with no card needed, then $10 a month covering five computers at once. Official pages checked do not state the engine, licence or a public source repository, and do not mention iOS."
   },
   {
+    "name": "Project B",
+    "slug": "project-b",
+    "website": "https://projectb.debkosh.com/",
+    "repository": "https://github.com/debkosh/project-b",
+    "engine": "chromium",
+    "engine_detail": "Chromium content layer, unpatched",
+    "platforms": [
+      "macos",
+      "android",
+      "linux"
+    ],
+    "licence": "MIT",
+    "open_source": true,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "listed_in": [],
+    "sources": [
+      "https://projectb.debkosh.com/",
+      "https://github.com/debkosh/project-b",
+      "https://github.com/debkosh/project-b/blob/main/README.md"
+    ],
+    "checked": "2026-11-27",
+    "notes": "Official pages offer builds for Apple silicon Macs, arm64 Android (10 or newer), and arm64 Linux, the last of these labelled a beta. The site describes it as free and open source. Official pages do not offer a Windows or iOS build."
+  },
+  {
     "name": "Quicksilver",
     "slug": "quicksilver",
     "website": "https://mercprojects.github.io/quicksilver/",
