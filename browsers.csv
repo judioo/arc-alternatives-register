@@ -29,6 +29,7 @@ Lilo,lilo,webkit,WebKit,macos,MIT,true,unknown,,,https://getlilo.app/,https://gi
 Magnetite,magnetite,chromium,Chromium (CEF),windows macos linux,EUPL-1.2,true,active,alpha,Free,https://magnetitebrowser.org/,https://github.com/magnetite-browser/magnetite,2026-11-25
 Meridian,meridian,chromium,Chromium (fork),windows macos,MIT,true,active,beta,Free,https://meridianbrowser.app,https://github.com/Undermove/meridian-browser,2026-11-25
 Mise,mise,chromium,Chromium (Electron),windows macos linux,GPL-3.0,true,active,beta,Free,https://rakosn1cek.github.io/Mise-browser,https://github.com/Rakosn1cek/Mise-browser,2026-11-25
+myArc,myarc,chromium,Chromium,macos linux windows,GPL-3.0,true,active,beta,Free,https://myarc.dev/,https://github.com/bitbonsai/myarc,2026-12-04
 Nez,nez,chromium,Chromium (ungoogled-chromium),windows,,,active,,Free,https://nezbrowser.com/,,2026-12-02
 Nook,nook,webkit,WebKit,macos,GPL-3.0,true,unknown,,,https://browsewithnook.com/,https://github.com/nook-browser/Nook,
 Nova Browser,nova-browser,mixed,"Chromium on Mac (per its maker on Reddit), WebKit on iPhone and iPad",ios macos windows linux android,,,active,,"Free, optional AI with your own provider key or a hosted option",https://browser.novaai.surf/,,2026-11-30
