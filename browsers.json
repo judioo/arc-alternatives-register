@@ -1474,6 +1474,31 @@
     "price": "Free"
   },
   {
+    "name": "Pi",
+    "slug": "pi",
+    "website": "https://pi-browser.chrisss.me/",
+    "repository": "https://github.com/ChrisCoder9000/pi-for-mac",
+    "engine": "chromium",
+    "engine_detail": "Chromium (fork), built on Cra",
+    "platforms": [
+      "macos"
+    ],
+    "licence": "MIT",
+    "open_source": true,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "sources": [
+      "https://pi-browser.chrisss.me/",
+      "https://github.com/ChrisCoder9000/pi-for-mac",
+      "https://github.com/ChrisCoder9000/pi-for-mac/blob/main/LICENSE",
+      "https://github.com/ChrisCoder9000/pi-for-mac/blob/main/docs/pi/PREVIEW-21.md",
+      "https://github.com/ChrisCoder9000/pi-for-mac/releases/tag/v0.1.0-pi.21"
+    ],
+    "checked": "2026-12-30",
+    "notes": "Called Pi Browser on its website and Pi for Mac in its repository, made by Christian Nonis and contributors and derived from Cra. Preview 21 (29 December 2026) is a developer preview for Apple silicon Macs on macOS 14 or later, signed and notarised, and its maker says to try it with a separate macOS account and sample data."
+  },
+  {
     "name": "Plop",
     "slug": "plop",
     "website": "https://plopbrowser.com/",
