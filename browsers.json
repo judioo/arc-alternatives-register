@@ -337,6 +337,30 @@
     "price": "Free (optional Patron $4/mo or $30/yr)"
   },
   {
+    "name": "brow",
+    "slug": "brow",
+    "website": "https://brow-app.github.io/",
+    "repository": "https://github.com/brow-app/brow",
+    "engine": "chromium",
+    "engine_detail": "Chromium (fork), built on Helium",
+    "platforms": [
+      "macos"
+    ],
+    "licence": "GPL-3.0",
+    "open_source": true,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "sources": [
+      "https://brow-app.github.io/",
+      "https://github.com/brow-app/brow",
+      "https://github.com/brow-app/brow/blob/main/LICENSE",
+      "https://github.com/brow-app/brow/releases/tag/v0.3.4"
+    ],
+    "checked": "2026-12-30",
+    "notes": "Made by the GitHub user efekaksa as a set of patches on top of Helium. brow 0.3.4 (26 December 2026) is an early release for Apple silicon Macs on macOS 26 or later, not signed with a paid Apple developer ID and without automatic updates."
+  },
+  {
     "name": "camber",
     "slug": "camber",
     "website": "https://www.yuvrajangadsingh.com/camber",
