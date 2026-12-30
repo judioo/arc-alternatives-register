@@ -5,35 +5,58 @@ Arc Reborn,arc-reborn,chromium,Chromium (CEF),macos,MPL-2.0,true,active,beta,Fre
 Arcium,arcium,chromium,Chromium (fork),macos,GPL-3.0,true,active,alpha,Free,,https://github.com/dr-baker/Arcium-macOS,2026-11-25
 Ardia,ardia,mixed,Chromium + WebKit,macos,GPL-3.0,true,active,beta,Free,https://ardia.dev/,https://github.com/ardia-browser/ardia,2026-11-25
 Argus,argus,webkit,WebKit (unconfirmed),,Proprietary,false,unknown,,,https://argusbrowser.io/,,
+Arko,arko,chromium,"Chromium, with a native interface in Rust and GPUI",macos windows linux ios android,GPL-3.0,true,active,,Free,https://mistbreak.github.io/arko/,https://github.com/MistBreak/arko,2026-12-30
 Arx,arx,chromium,Chromium (fork),macos,GPL-3.0,true,active,beta,Free,https://arxbrowser.net/,https://github.com/capturecontext/arx-browser,2026-11-25
 Aside,aside,chromium,Chromium (fork),windows macos,Proprietary,false,active,stable,Freemium,https://aside.com/,,2026-11-25
+Astraia,astraia,chromium,Chromium,macos ios windows android,Proprietary,false,active,,Free,https://astraia-browser.com/,,2026-12-30
 Bay,bay,mixed,"Chromium 154 (CEF 8037, ungoogled patches) with WebKit for streaming sites",macos windows linux,Apache-2.0,true,active,stable,Free,https://baybrowser.in/,https://github.com/krishkalaria12/bay,2026-11-26
 Blanc,blanc,chromium,Chromium (Electron),windows macos linux ios,MIT,true,active,stable,Free (optional Patron $4/mo or $30/yr),https://blanc.day/,https://github.com/bnfy/blanc,2026-11-25
+brow,brow,chromium,"Chromium (fork), built on Helium",macos,GPL-3.0,true,active,,Free,https://brow-app.github.io/,https://github.com/brow-app/brow,2026-12-30
 camber,camber,chromium,Chromium (Electron),windows macos linux,GPL-3.0,true,active,beta,Free,https://www.yuvrajangadsingh.com/camber,https://github.com/yuvrajangadsingh/camber,2026-11-25
+Clair Browser,clair-browser,chromium,"Chromium (ungoogled-chromium), with a native Swift and AppKit interface",macos,GPL-3.0,true,active,beta,,https://clairbrowser.com/,https://github.com/clairbrowser/clair,2026-12-10
 Click,click,webkit,WebKit,macos,,,unknown,,,https://clickbrowser.app/,,
 Compass,compass,chromium,Chromium 157 (full Chromium fork),macos windows linux ios android,BSD-3-Clause,true,active,stable,Free,https://compassbrowser.org/,https://github.com/Compass-Browser/Compass,2026-11-26
+Covenant,covenant,mixed,"Gecko (Firefox ESR) on desktop, GeckoView on Android, WebKit on iOS",macos windows linux ios android,Proprietary,false,active,beta,"Free, Cloud Sync $12 a year, Cloud Sync with VPN $60 a year",https://covenantbrowser.com/,,2026-12-21
 Cra,cra,chromium,Chromium (CEF),macos ios,MIT,true,active,beta,Free,https://crabrowser.app/,https://github.com/VictorKildahl/cra,2026-11-25
+Crescent Browser,crescent-browser,mixed,"Chromium (fork) on macOS, WebKit on iOS and iPadOS",macos ios windows linux android,MIT,true,active,,"Free, sync through your own Hub free, Crescent Cloud $1.99 a month or $19.99 a year as a launch offer, Crescent Cloud Plus $6.99 a month or $69.99 a year",https://crescentbrowser.com/,https://github.com/Crescent-Browser/crescent-browser,2026-12-23
 Crest,crest,mixed,Chromium + WebKit,macos ios,MPL-2.0,true,active,beta,Free,https://crestbrowser.com/,https://github.com/crest-browser/Crest,2026-11-25
 Darni,darni,chromium,Chromium (fork),macos,Apache-2.0,true,active,beta,Free,https://darni.imara.ae/,https://github.com/judioo/darni,2026-11-26
+Dew,dew,mixed,"WebKit + Chromium, side by side",macos windows linux,Proprietary,false,active,,"Free with 500 AI credits a month, paid plans from $20 a month",https://www.dewbrowser.com/,,2026-12-04
 Dia,dia,chromium,Chromium,windows macos,Proprietary,false,active,stable,Freemium,https://www.diabrowser.com/,,2026-11-25
-Firn,firn,webkit,WebKit,macos,MPL-2.0,true,unknown,,,https://firnbrowser.com/,https://github.com/dwurgy/firn,
+Faro,faro,mixed,"Chromium on macOS, WebKit on iPhone and iPad",macos ios,,,active,,"Free, Faro Connect $2.99 a month or $29.99 a year",https://intrapixel.com/faro/,,2026-12-10
+Firn,firn,webkit,WebKit,macos ios,,,active,,Free,https://firnbrowser.com/,,2026-12-30
 Flecha,flecha,chromium,Chromium (fork),macos,MIT,true,active,alpha,Free,https://flecha.dev/,https://github.com/lucianodiisouza/flecha-browser,2026-11-25
 Flux,flux,chromium,Chromium (fork),macos,MPL-2.0,true,active,alpha,Free,https://flux-browser.com/,https://github.com/steeven-th/flux,2026-11-25
 Halo,halo,chromium,Chromium (fork),macos,Proprietary,false,active,beta,Free during the beta,https://oxyism.com/,,2026-11-25
 Helium,helium,chromium,Chromium (fork),windows macos linux,GPL-3.0,true,active,beta,Free,https://helium.computer/,https://github.com/imputnet/helium,2026-11-25
 ilo,ilo,chromium,"Chromium 157 (ungoogled-chromium), with WebKit for protected video on Mac",macos windows linux,GPL-3.0-or-later,true,active,beta,Free,https://ilobrowser.com/,https://github.com/MartinPTielemans/ilo,2026-11-26
+Keystone,keystone,chromium,Chromium (CEF),macos,MPL-2.0,true,active,pre-alpha,,,https://github.com/insacc/keystone,2026-12-23
+Lake,lake,webkit,WebKit (iOS),ios,,,active,,Free,https://browselake.com/,,2026-12-21
+Lar,lar,unknown,,ios,,,active,beta,,,,2026-11-27
 Lilo,lilo,webkit,WebKit,macos,MIT,true,unknown,,,https://getlilo.app/,https://github.com/Alexays/Lilo,
 Magnetite,magnetite,chromium,Chromium (CEF),windows macos linux,EUPL-1.2,true,active,alpha,Free,https://magnetitebrowser.org/,https://github.com/magnetite-browser/magnetite,2026-11-25
+Melon,melon,mixed,"Chromium (ungoogled-chromium) with a native Swift and AppKit interface on macOS, WebKit on iPhone",macos ios,Apache-2.0,true,active,,Free,https://melon.surf,https://github.com/ybouane/melon,2026-12-30
 Meridian,meridian,chromium,Chromium (fork),windows macos,MIT,true,active,beta,Free,https://meridianbrowser.app,https://github.com/Undermove/meridian-browser,2026-11-25
 Mise,mise,chromium,Chromium (Electron),windows macos linux,GPL-3.0,true,active,beta,Free,https://rakosn1cek.github.io/Mise-browser,https://github.com/Rakosn1cek/Mise-browser,2026-11-25
+Murshid,murshid,chromium,Chromium (Electron),macos windows linux,GPL-3.0-or-later,true,active,,Free,https://murshid.one/,https://github.com/webbrain-one/webbrain/tree/main/apps/murshid,2026-12-21
+myArc,myarc,mixed,"Chromium on macOS and Linux, WebKit on iPadOS",macos linux ios windows,GPL-3.0,true,active,,Free,https://myarc.dev/,https://github.com/bitbonsai/myarc,2026-12-30
+Nez,nez,chromium,Chromium (ungoogled-chromium),windows,,,active,,Free,https://nezbrowser.com/,,2026-12-02
 Nook,nook,webkit,WebKit,macos,GPL-3.0,true,unknown,,,https://browsewithnook.com/,https://github.com/nook-browser/Nook,
+Nova Browser,nova-browser,mixed,"Chromium on Mac (per its maker on Reddit), WebKit on iPhone and iPad",ios macos windows linux android,,,active,,"Free, optional AI with your own provider key or a hosted option",https://browser.novaai.surf/,,2026-11-30
+Open Arc,open-arc,chromium,Chromium (Electron),macos windows linux,MIT,true,active,,Free,https://jaskirat1616.github.io/open-arc/,https://github.com/jaskirat1616/open-arc,2026-12-24
 OpenArch,openarch,mixed,"Chromium 158 (Chrome's own framework, CEF dropped in 0.4.0), WebKit for DRM streaming",macos ios,MIT,true,active,beta,Free,https://openarch.app/,https://github.com/dpfaffenbauer/OpenArch,2026-11-26
 Ora,ora,webkit,WebKit,macos,GPL-3.0,true,unknown,,,,https://github.com/the-ora/browser,
-Orion,orion,webkit,WebKit,macos ios,Proprietary,false,unknown,,,https://orionbrowser.com/,,
+Oriel,oriel,chromium,Chromium (Electron),windows,MIT,true,active,,Free,https://oriel.charstudio.app,https://github.com/carpaaaaa/oriel,2026-11-27
+Orion,orion,webkit,WebKit,macos ios,Proprietary,false,unknown,,,https://orionbrowser.com/,,2026-11-27
 Ortix,ortix,webkit,WebKit,macos,Proprietary,false,unknown,,,https://systembionic.com/ortix,,
 Phi,phi,chromium,Chromium (fork),windows macos,Apache-2.0,true,active,stable,Free,https://phibrowser.com/,https://github.com/phibrowser/phibrowser-mac,2026-11-25
+Pi,pi,chromium,"Chromium (fork), built on Cra",macos,MIT,true,active,,Free,https://pi-browser.chrisss.me/,https://github.com/ChrisCoder9000/pi-for-mac,2026-12-30
+Plop,plop,unknown,,ios macos,,,active,,$2.99 on the App Store for iPhone and iPad,https://plopbrowser.com/,,2026-11-27
 Point,point,webkit,WebKit,macos,,,unknown,,,https://baculinivan-web.github.io/point-browser-landing/,https://github.com/baculinivan-web/Point,
 Polar,polar,chromium,Chromium,windows macos,,,active,beta,Freemium,https://polarbrowser.com/,,2026-11-25
+Portelon,portelon,unknown,,macos windows linux,,,active,,Free,https://portelon.com/,,2026-12-30
+Project B,project-b,chromium,"Chromium content layer, unpatched",macos android linux,MIT,true,active,,Free,https://projectb.debkosh.com/,https://github.com/debkosh/project-b,2026-11-27
+Quicksilver,quicksilver,mixed,"Chromium (Electron) on Windows and macOS, WebKit (WebKitGTK) on Linux",windows macos linux,,false,active,beta,,https://mercprojects.github.io/quicksilver/,https://github.com/MercProjects/Quicksilver,2026-11-27
 Quo,quo,webkit,WebKit,macos ios,MIT,true,unknown,,,https://quobrowser.com/,https://github.com/razegrowth/Quo,
 Refrax,refrax,mixed,WebKit (WKWebView) with a Chromium 155 option (ungoogled-chromium),macos,GPL-3.0,true,active,beta,Free,https://kagerou.glass/refrax/,https://github.com/kageroumado/refrax-browser,2026-11-26
 Sailfish,sailfish,chromium,Chromium (fork),macos ios,Apache-2.0,true,active,alpha,Free,https://www.sail.fish/,https://github.com/SailfishBrowser/macOS,2026-11-25
@@ -44,12 +67,14 @@ Surf,surf,chromium,Chromium (Electron),windows macos linux,Apache-2.0,true,activ
 Swell,swell,gecko,Firefox (Gecko),macos linux,MPL-2.0,true,unknown,,,https://ivantacca.github.io/swell/,https://github.com/ivantacca/swell,
 Tangent,tangent,chromium,Chromium (fork),,,,unknown,,,https://tangent.place/,,
 Tarn,tarn,mixed,"WebKit, Chromium",macos windows linux ios android,GPL-3.0,true,active,alpha,Free,https://tarnbrowser.com/,https://github.com/Quavon-dev/tarn-browser,2026-11-25
+Trailboard,trailboard,chromium,"Chromium (CEF), Rust",linux,Apache-2.0,true,active,,Free,https://ayushkr2003.github.io/trailboard/,https://github.com/AyushKr2003/trailboard,2026-11-30
 Vane,vane,webkit,WebKit,macos,MIT,true,unknown,,,https://vane.so/,https://github.com/notnaki/vane,
+Vimma,vimma,gecko,Firefox (Gecko),linux macos,MPL-2.0,true,active,alpha,,https://vimma.dev,https://github.com/vimma-browser/vimma,2026-11-27
 Viola,viola,chromium,Chromium,windows macos linux ios android,,,active,beta,Freemium (Pro €29/month),https://violabrowser.com/,,2026-11-25
 Wren,wren,chromium,"Chromium 158 (Wren Runtime 0.6.1, a native wrapper, not Electron)",macos,MPL-2.0,true,active,beta,Free,https://wrenbrowser.com/,https://github.com/MultiboxLabs/wren-browser,2026-11-26
 Xelium,xelium,chromium,Chromium (fork),macos,GPL-3.0,true,active,alpha,Free,,https://github.com/minervanet/xelium-macos,2026-11-25
 Yab,yab,mixed,WebKit + Chromium,macos ios android,Apache-2.0,true,active,beta,Free,https://yetanotherbrowser.com/,https://github.com/yetanotherbrowser/yab,2026-11-25
-Yalqen,yalqen,chromium,Chromium (Electron),macos,MIT,true,active,beta,Free,https://yalqen.com/,https://github.com/YSamed/yalqen,2026-11-25
+Yalqen,yalqen,chromium,Chromium (Electron),macos windows linux,MIT,true,active,beta,Free,https://yalqen.com/,https://github.com/YSamed/yalqen,2026-12-30
 YARC,yarc,chromium,Chromium (Electron),windows macos linux,GPL-3.0,true,active,beta,Free,https://yenebeb.nl/yarc,https://github.com/yenebeb/yarc,2026-11-25
 Zen,zen,gecko,Firefox (Gecko),windows macos linux,MPL-2.0,true,unknown,,,https://zen-browser.app/,https://github.com/zen-browser/desktop,
 Zephium,zephium,mixed,WebKit (macOS) + Chromium (Windows),windows macos,MPL-2.0,true,unknown,,,https://zephium.app,https://github.com/zephium-browser/Zephium,

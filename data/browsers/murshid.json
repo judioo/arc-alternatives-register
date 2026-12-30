@@ -1,0 +1,25 @@
+{
+  "name": "Murshid",
+  "slug": "murshid",
+  "website": "https://murshid.one/",
+  "repository": "https://github.com/webbrain-one/webbrain/tree/main/apps/murshid",
+  "engine": "chromium",
+  "engine_detail": "Chromium (Electron)",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "licence": "GPL-3.0-or-later",
+  "open_source": true,
+  "status": "active",
+  "price": "Free",
+  "sources": [
+    "https://murshid.one/",
+    "https://github.com/webbrain-one/webbrain/tree/main/apps/murshid",
+    "https://github.com/webbrain-one/webbrain/blob/main/apps/murshid/package.json",
+    "https://github.com/webbrain-one/webbrain/releases/tag/murshid-v0.1.11"
+  ],
+  "checked": "2026-12-21",
+  "notes": "A development preview with the WebBrain agent built in. 0.1.11 for macOS 12 or later is universal (Apple silicon and Intel), signed with a Developer ID but not notarized by Apple."
+}

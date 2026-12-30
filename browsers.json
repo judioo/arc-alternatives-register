@@ -187,6 +187,34 @@
     "notes": null
   },
   {
+    "name": "Arko",
+    "slug": "arko",
+    "website": "https://mistbreak.github.io/arko/",
+    "repository": "https://github.com/MistBreak/arko",
+    "engine": "chromium",
+    "engine_detail": "Chromium, with a native interface in Rust and GPUI",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux",
+      "ios",
+      "android"
+    ],
+    "licence": "GPL-3.0",
+    "open_source": true,
+    "status": "active",
+    "price": "Free",
+    "sources": [
+      "https://mistbreak.github.io/arko/",
+      "https://mistbreak.github.io/arko/downloads/",
+      "https://github.com/MistBreak/arko",
+      "https://github.com/MistBreak/arko/blob/main/LICENSE",
+      "https://github.com/MistBreak/arko/releases/tag/v0.7.4"
+    ],
+    "checked": "2026-12-30",
+    "notes": "Arko 0.7.4 (28 December 2026) is for macOS 14 or later on Apple silicon and Intel, notarised by Apple, and for Windows and Linux. The iPhone and iPad app is on TestFlight, and Android is an APK on the releases page."
+  },
+  {
     "name": "Arx",
     "slug": "arx",
     "website": "https://arxbrowser.net/",
@@ -245,6 +273,33 @@
     "notes": null,
     "maturity": "stable",
     "price": "Freemium"
+  },
+  {
+    "name": "Astraia",
+    "slug": "astraia",
+    "website": "https://astraia-browser.com/",
+    "repository": null,
+    "engine": "chromium",
+    "engine_detail": "Chromium",
+    "platforms": [
+      "macos",
+      "ios",
+      "windows",
+      "android"
+    ],
+    "licence": "Proprietary",
+    "open_source": false,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "sources": [
+      "https://astraia-browser.com/",
+      "https://astraia-browser.com/whats-new",
+      "https://astraia-browser.com/arc-alternative",
+      "https://astraia-browser.com/from-arc"
+    ],
+    "checked": "2026-12-30",
+    "notes": "Astraia 1.0.3 for Mac (28 December 2026) needs macOS 14 or later on Apple silicon, is signed and notarised, and asks for an email sign-in the first time it opens. Its website says the iPhone app is coming to the App Store, and that iPad, Windows and Android are on the way."
   },
   {
     "name": "Bay",
@@ -337,6 +392,30 @@
     "price": "Free (optional Patron $4/mo or $30/yr)"
   },
   {
+    "name": "brow",
+    "slug": "brow",
+    "website": "https://brow-app.github.io/",
+    "repository": "https://github.com/brow-app/brow",
+    "engine": "chromium",
+    "engine_detail": "Chromium (fork), built on Helium",
+    "platforms": [
+      "macos"
+    ],
+    "licence": "GPL-3.0",
+    "open_source": true,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "sources": [
+      "https://brow-app.github.io/",
+      "https://github.com/brow-app/brow",
+      "https://github.com/brow-app/brow/blob/main/LICENSE",
+      "https://github.com/brow-app/brow/releases/tag/v0.3.4"
+    ],
+    "checked": "2026-12-30",
+    "notes": "Made by the GitHub user efekaksa as a set of patches on top of Helium. brow 0.3.4 (26 December 2026) is an early release for Apple silicon Macs on macOS 26 or later, not signed with a paid Apple developer ID and without automatic updates."
+  },
+  {
     "name": "camber",
     "slug": "camber",
     "website": "https://www.yuvrajangadsingh.com/camber",
@@ -366,6 +445,31 @@
     "notes": null,
     "maturity": "beta",
     "price": "Free"
+  },
+  {
+    "name": "Clair Browser",
+    "slug": "clair-browser",
+    "website": "https://clairbrowser.com/",
+    "repository": "https://github.com/clairbrowser/clair",
+    "engine": "chromium",
+    "engine_detail": "Chromium (ungoogled-chromium), with a native Swift and AppKit interface",
+    "platforms": [
+      "macos"
+    ],
+    "licence": "GPL-3.0",
+    "open_source": true,
+    "status": "active",
+    "maturity": "beta",
+    "price": null,
+    "listed_in": [],
+    "sources": [
+      "https://clairbrowser.com/",
+      "https://github.com/clairbrowser/clair",
+      "https://github.com/clairbrowser/clair/releases/tag/v0.4.0",
+      "https://www.reddit.com/r/ArcBrowser/comments/1yfztaf/clair_browser_opensource_native_macos_arc/"
+    ],
+    "checked": "2026-12-10",
+    "notes": "Apple silicon only, macOS 15.6 or later. Its FAQ says Clair 1.0 launches in January 2027, with a phone companion app planned after that. The name and artwork are excluded from the GPL."
   },
   {
     "name": "Click",
@@ -441,6 +545,35 @@
     "price": "Free"
   },
   {
+    "name": "Covenant",
+    "slug": "covenant",
+    "website": "https://covenantbrowser.com/",
+    "repository": null,
+    "engine": "mixed",
+    "engine_detail": "Gecko (Firefox ESR) on desktop, GeckoView on Android, WebKit on iOS",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux",
+      "ios",
+      "android"
+    ],
+    "licence": "Proprietary",
+    "open_source": false,
+    "status": "active",
+    "maturity": "beta",
+    "price": "Free, Cloud Sync $12 a year, Cloud Sync with VPN $60 a year",
+    "sources": [
+      "https://covenantbrowser.com/",
+      "https://covenantbrowser.com/download/",
+      "https://covenantbrowser.com/memberships/",
+      "https://covenantbrowser.com/open-source/",
+      "https://upd8.cc/p/covenant"
+    ],
+    "checked": "2026-12-21",
+    "notes": "From Kadence Labs. Desktop is a public beta, macOS on Apple silicon. The iOS and Android apps are previews, with no public App Store listing or TestFlight link found."
+  },
+  {
     "name": "Cra",
     "slug": "cra",
     "website": "https://crabrowser.app/",
@@ -470,6 +603,35 @@
     "notes": null,
     "maturity": "beta",
     "price": "Free"
+  },
+  {
+    "name": "Crescent Browser",
+    "slug": "crescent-browser",
+    "website": "https://crescentbrowser.com/",
+    "repository": "https://github.com/Crescent-Browser/crescent-browser",
+    "engine": "mixed",
+    "engine_detail": "Chromium (fork) on macOS, WebKit on iOS and iPadOS",
+    "platforms": [
+      "macos",
+      "ios",
+      "windows",
+      "linux",
+      "android"
+    ],
+    "licence": "MIT",
+    "open_source": true,
+    "status": "active",
+    "price": "Free, sync through your own Hub free, Crescent Cloud $1.99 a month or $19.99 a year as a launch offer, Crescent Cloud Plus $6.99 a month or $69.99 a year",
+    "sources": [
+      "https://crescentbrowser.com/",
+      "https://crescentbrowser.com/pricing.html",
+      "https://github.com/Crescent-Browser/crescent-browser",
+      "https://github.com/Crescent-Browser/crescent-browser/releases/tag/desktop-v0.1.5",
+      "https://github.com/Crescent-Browser/crescent-browser/blob/main/LICENSE",
+      "https://apps.apple.com/us/app/crescent-browser/id6838622148"
+    ],
+    "checked": "2026-12-23",
+    "notes": "macOS v0.1.5 is out for macOS 15.4 or later on Apple silicon, signed and notarised. The iPhone and iPad app (1.1.1, iOS and iPadOS 17 or later, seller Minyu Gao) is on the App Store, and Windows, Linux and Android are listed as coming soon."
   },
   {
     "name": "Crest",
@@ -529,6 +691,31 @@
     "price": "Free"
   },
   {
+    "name": "Dew",
+    "slug": "dew",
+    "website": "https://www.dewbrowser.com/",
+    "repository": null,
+    "engine": "mixed",
+    "engine_detail": "WebKit + Chromium, side by side",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "licence": "Proprietary",
+    "open_source": false,
+    "status": "active",
+    "maturity": null,
+    "price": "Free with 500 AI credits a month, paid plans from $20 a month",
+    "listed_in": [],
+    "sources": [
+      "https://www.dewbrowser.com/",
+      "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+    ],
+    "checked": "2026-12-04",
+    "notes": "Out now for macOS 15 or later on Apple silicon. Windows and Linux are announced as coming very soon, and there is no iOS version. Not open source yet, though its maker plans to open it."
+  },
+  {
     "name": "Dia",
     "slug": "dia",
     "website": "https://www.diabrowser.com/",
@@ -559,27 +746,57 @@
     "price": "Freemium"
   },
   {
+    "name": "Faro",
+    "slug": "faro",
+    "website": "https://intrapixel.com/faro/",
+    "repository": null,
+    "engine": "mixed",
+    "engine_detail": "Chromium on macOS, WebKit on iPhone and iPad",
+    "platforms": [
+      "macos",
+      "ios"
+    ],
+    "licence": null,
+    "open_source": null,
+    "status": "active",
+    "maturity": null,
+    "price": "Free, Faro Connect $2.99 a month or $29.99 a year",
+    "listed_in": [],
+    "sources": [
+      "https://intrapixel.com/faro/",
+      "https://apps.apple.com/us/app/faro-browser/id6826882539",
+      "https://www.reddit.com/r/ArcBrowser/comments/1yc5pcs/faro_an_arc_and_arc_search_ios_replacement_app/",
+      "https://developer.apple.com/app-store/review/guidelines/#2.5.6"
+    ],
+    "checked": "2026-12-10",
+    "notes": "Made by Hernan Rosario (IntraPixel). The Mac app needs Apple silicon and macOS 14 or later. The iPhone and iPad app has been on the App Store since 14 November 2026."
+  },
+  {
     "name": "Firn",
     "slug": "firn",
     "website": "https://firnbrowser.com/",
-    "repository": "https://github.com/dwurgy/firn",
+    "repository": null,
     "engine": "webkit",
     "engine_detail": "WebKit",
     "platforms": [
-      "macos"
+      "macos",
+      "ios"
     ],
-    "licence": "MPL-2.0",
-    "open_source": true,
-    "status": "unknown",
+    "licence": null,
+    "open_source": null,
+    "status": "active",
+    "price": "Free",
     "listed_in": [
       "awesome-arc-alternatives"
     ],
     "sources": [
       "https://firnbrowser.com/",
-      "https://github.com/dwurgy/firn"
+      "https://firnbrowser.com/press",
+      "https://firnbrowser.com/support",
+      "https://apps.apple.com/us/app/firn-browser/id6829053602"
     ],
-    "checked": null,
-    "notes": null
+    "checked": "2026-12-30",
+    "notes": "For macOS 14 or later, and for iPhone and iPad on iOS and iPadOS 26 or later, on the App Store since 25 November 2026. Its source, under MPL-2.0 in November, is no longer public at its old address on 30 December 2026."
   },
   {
     "name": "Flecha",
@@ -737,6 +954,73 @@
     "price": "Free"
   },
   {
+    "name": "Keystone",
+    "slug": "keystone",
+    "website": null,
+    "repository": "https://github.com/insacc/keystone",
+    "engine": "chromium",
+    "engine_detail": "Chromium (CEF)",
+    "platforms": [
+      "macos"
+    ],
+    "licence": "MPL-2.0",
+    "open_source": true,
+    "status": "active",
+    "maturity": "pre-alpha",
+    "price": null,
+    "sources": [
+      "https://github.com/insacc/keystone",
+      "https://github.com/insacc/keystone/blob/main/LICENSE",
+      "https://github.com/insacc/keystone-releases/releases/latest",
+      "https://github.com/insacc/keystone-releases/releases/tag/v0.0.2-202612212329"
+    ],
+    "checked": "2026-12-23",
+    "notes": "Native Swift and AppKit, with web pages rendered by Chromium through CEF. Keystone 0.0.2 (22 December 2026) is a signed and notarised download for Apple silicon Macs on macOS 14 or later."
+  },
+  {
+    "name": "Lake",
+    "slug": "lake",
+    "website": "https://browselake.com/",
+    "repository": null,
+    "engine": "webkit",
+    "engine_detail": "WebKit (iOS)",
+    "platforms": [
+      "ios"
+    ],
+    "licence": null,
+    "open_source": null,
+    "status": "active",
+    "price": "Free",
+    "sources": [
+      "https://browselake.com/",
+      "https://apps.apple.com/us/app/lake-browser/id6833694926"
+    ],
+    "checked": "2026-12-21",
+    "notes": "Lake Browser on the App Store from ZENHIX PTY LTD, version 1.0.9 of 19 December 2026. The website says iPhone, iOS 17 or later, and the App Store listing also covers iPad. No macOS release."
+  },
+  {
+    "name": "Lar",
+    "slug": "lar",
+    "website": null,
+    "repository": null,
+    "engine": "unknown",
+    "engine_detail": null,
+    "platforms": [
+      "ios"
+    ],
+    "licence": null,
+    "open_source": null,
+    "status": "active",
+    "maturity": "beta",
+    "price": null,
+    "listed_in": [],
+    "sources": [
+      "https://testflight.apple.com/join/57gqjX9z"
+    ],
+    "checked": "2026-11-27",
+    "notes": "Public TestFlight for iPhone and iPad. The TestFlight page describes Lar as a private browser with threads instead of tabs, and says it is available on iOS. No official website or source repository was found on 27 November 2026."
+  },
+  {
     "name": "Lilo",
     "slug": "lilo",
     "website": "https://getlilo.app/",
@@ -789,6 +1073,33 @@
     "notes": null,
     "maturity": "alpha",
     "price": "Free"
+  },
+  {
+    "name": "Melon",
+    "slug": "melon",
+    "website": "https://melon.surf",
+    "repository": "https://github.com/ybouane/melon",
+    "engine": "mixed",
+    "engine_detail": "Chromium (ungoogled-chromium) with a native Swift and AppKit interface on macOS, WebKit on iPhone",
+    "platforms": [
+      "macos",
+      "ios"
+    ],
+    "licence": "Apache-2.0",
+    "open_source": true,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "listed_in": [],
+    "sources": [
+      "https://melon.surf",
+      "https://github.com/ybouane/melon",
+      "https://github.com/ybouane/melon/releases/tag/v159.0.8154.112-1.0.25",
+      "https://apps.apple.com/app/melon-browser/id6841329445",
+      "https://www.reddit.com/r/macapps/comments/1yb1hvb/os_i_built_the_browser_i_wish_arc_had_become/"
+    ],
+    "checked": "2026-12-30",
+    "notes": "Arc-style Spaces, one per project, each holding its tabs with terminals, files, notes and Claude or Codex coding agents, run on the Mac or over SSH. Apple silicon and Intel, macOS 13 or later, no account needed. Melon Mobile for iPhone has been free on the App Store since 3 December 2026 (iOS 26 or later)."
   },
   {
     "name": "Meridian",
@@ -854,6 +1165,84 @@
     "price": "Free"
   },
   {
+    "name": "Murshid",
+    "slug": "murshid",
+    "website": "https://murshid.one/",
+    "repository": "https://github.com/webbrain-one/webbrain/tree/main/apps/murshid",
+    "engine": "chromium",
+    "engine_detail": "Chromium (Electron)",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "licence": "GPL-3.0-or-later",
+    "open_source": true,
+    "status": "active",
+    "price": "Free",
+    "sources": [
+      "https://murshid.one/",
+      "https://github.com/webbrain-one/webbrain/tree/main/apps/murshid",
+      "https://github.com/webbrain-one/webbrain/blob/main/apps/murshid/package.json",
+      "https://github.com/webbrain-one/webbrain/releases/tag/murshid-v0.1.11"
+    ],
+    "checked": "2026-12-21",
+    "notes": "A development preview with the WebBrain agent built in. 0.1.11 for macOS 12 or later is universal (Apple silicon and Intel), signed with a Developer ID but not notarized by Apple."
+  },
+  {
+    "name": "myArc",
+    "slug": "myarc",
+    "website": "https://myarc.dev/",
+    "repository": "https://github.com/bitbonsai/myarc",
+    "engine": "mixed",
+    "engine_detail": "Chromium on macOS and Linux, WebKit on iPadOS",
+    "platforms": [
+      "macos",
+      "linux",
+      "ios",
+      "windows"
+    ],
+    "licence": "GPL-3.0",
+    "open_source": true,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "listed_in": [],
+    "sources": [
+      "https://myarc.dev/",
+      "https://myarc.dev/download/",
+      "https://myarc.dev/ipad/",
+      "https://github.com/bitbonsai/myarc",
+      "https://github.com/bitbonsai/myarc/releases/tag/v1.2.2"
+    ],
+    "checked": "2026-12-30",
+    "notes": "myArc 1.2.2 (29 December 2026) is for macOS 15 or later on Apple silicon, signed and notarised, and for Linux on x86_64 and ARM64. The iPad app is on TestFlight as Bonsai Browser for iPadOS, and Windows is listed as coming soon."
+  },
+  {
+    "name": "Nez",
+    "slug": "nez",
+    "website": "https://nezbrowser.com/",
+    "repository": null,
+    "engine": "chromium",
+    "engine_detail": "Chromium (ungoogled-chromium)",
+    "platforms": [
+      "windows"
+    ],
+    "licence": null,
+    "open_source": null,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "listed_in": [],
+    "sources": [
+      "https://nezbrowser.com/",
+      "https://github.com/faisalkindi/nez-releases/releases/tag/v157.0.8103.38-r1",
+      "https://www.reddit.com/r/browsers/comments/1x01nly/nez_a_free_windows_browser_with_vertical_tabs/"
+    ],
+    "checked": "2026-12-02",
+    "notes": "Windows 10 and 11, 64-bit only, and its site says there is no Mac or phone version yet. Vertical tabs, Spaces, Essentials, split view, Glance and uBlock Origin built in, and it imports Arc Spaces and pinned tabs. Builds come from GitHub Releases and update themselves. The releases repository holds the website and installers, not source code."
+  },
+  {
     "name": "Nook",
     "slug": "nook",
     "website": "https://browsewithnook.com/",
@@ -875,6 +1264,64 @@
     ],
     "checked": null,
     "notes": null
+  },
+  {
+    "name": "Nova Browser",
+    "slug": "nova-browser",
+    "website": "https://browser.novaai.surf/",
+    "repository": null,
+    "engine": "mixed",
+    "engine_detail": "Chromium on Mac (per its maker on Reddit), WebKit on iPhone and iPad",
+    "platforms": [
+      "ios",
+      "macos",
+      "windows",
+      "linux",
+      "android"
+    ],
+    "licence": null,
+    "open_source": null,
+    "status": "active",
+    "maturity": null,
+    "price": "Free, optional AI with your own provider key or a hosted option",
+    "listed_in": [],
+    "sources": [
+      "https://browser.novaai.surf/",
+      "https://browser.novaai.surf/switch-from-arc.html",
+      "https://browser.novaai.surf/support.html",
+      "https://apps.apple.com/us/app/nova-browser-one-experience/id6826996136",
+      "https://testflight.apple.com/join/AcG4gmMB",
+      "https://www.reddit.com/r/browsers/comments/1y8zvx3/nova_browser_arcstyle_spaces_across_mac_iphone/"
+    ],
+    "checked": "2026-11-30",
+    "notes": "iPhone and iPad are on the public App Store, free, from k0 Inc., version 0.2.5 of 14 November 2026, requiring iOS and iPadOS 17 or later, with a TestFlight beta too. The Mac edition is a free, notarised preview for Apple silicon on macOS 14 or later (0.2.76 on 30 November 2026) and imports Arc Spaces, Favorites and pinned tabs. Its maker says on Reddit that Windows and Linux builds exist but aren't released, and that Android is coming. Official pages checked don't state a licence or source repository."
+  },
+  {
+    "name": "Open Arc",
+    "slug": "open-arc",
+    "website": "https://jaskirat1616.github.io/open-arc/",
+    "repository": "https://github.com/jaskirat1616/open-arc",
+    "engine": "chromium",
+    "engine_detail": "Chromium (Electron)",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "licence": "MIT",
+    "open_source": true,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "sources": [
+      "https://jaskirat1616.github.io/open-arc/",
+      "https://github.com/jaskirat1616/open-arc",
+      "https://github.com/jaskirat1616/open-arc/blob/main/LICENSE",
+      "https://github.com/jaskirat1616/open-arc/blob/main/package.json",
+      "https://github.com/jaskirat1616/open-arc/releases/tag/v1.1.1"
+    ],
+    "checked": "2026-12-24",
+    "notes": "Made by Jaskirat Singh, with an Electron shell around a Next.js and React interface. Open Arc 1.1.1 (24 December 2026) is an early release for Apple silicon Macs, ad hoc signed and not notarised, with 64-bit Windows and Linux downloads too."
   },
   {
     "name": "OpenArch",
@@ -956,6 +1403,30 @@
     "notes": null
   },
   {
+    "name": "Oriel",
+    "slug": "oriel",
+    "website": "https://oriel.charstudio.app",
+    "repository": "https://github.com/carpaaaaa/oriel",
+    "engine": "chromium",
+    "engine_detail": "Chromium (Electron)",
+    "platforms": [
+      "windows"
+    ],
+    "licence": "MIT",
+    "open_source": true,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "listed_in": [],
+    "sources": [
+      "https://oriel.charstudio.app",
+      "https://github.com/carpaaaaa/oriel",
+      "https://github.com/carpaaaaa/oriel/blob/main/README.md"
+    ],
+    "checked": "2026-11-27",
+    "notes": "An unofficial port of Search, the Mac browser by Office Commun, made by Char Studio for Windows 10 and 11 on x64 and ARM64. It is not affiliated with or endorsed by Office Commun. Also offered in the Microsoft Store. Official pages do not mention iOS."
+  },
+  {
     "name": "Orion",
     "slug": "orion",
     "website": "https://orionbrowser.com/",
@@ -973,10 +1444,13 @@
       "awesome-arc-alternatives"
     ],
     "sources": [
-      "https://orionbrowser.com/"
+      "https://orionbrowser.com/",
+      "https://blog.kagi.com/update-orion-linux-windows",
+      "https://github.com/kagisearch/orion-linux",
+      "https://github.com/kagisearch/orion-windows"
     ],
-    "checked": null,
-    "notes": null
+    "checked": "2026-11-27",
+    "notes": "Kagi has ended development of Orion for Linux and Windows and published their source as read-only archives under Apache-2.0, to focus on macOS and iOS."
   },
   {
     "name": "Ortix",
@@ -1031,6 +1505,56 @@
     "price": "Free"
   },
   {
+    "name": "Pi",
+    "slug": "pi",
+    "website": "https://pi-browser.chrisss.me/",
+    "repository": "https://github.com/ChrisCoder9000/pi-for-mac",
+    "engine": "chromium",
+    "engine_detail": "Chromium (fork), built on Cra",
+    "platforms": [
+      "macos"
+    ],
+    "licence": "MIT",
+    "open_source": true,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "sources": [
+      "https://pi-browser.chrisss.me/",
+      "https://github.com/ChrisCoder9000/pi-for-mac",
+      "https://github.com/ChrisCoder9000/pi-for-mac/blob/main/LICENSE",
+      "https://github.com/ChrisCoder9000/pi-for-mac/blob/main/docs/pi/PREVIEW-21.md",
+      "https://github.com/ChrisCoder9000/pi-for-mac/releases/tag/v0.1.0-pi.21"
+    ],
+    "checked": "2026-12-30",
+    "notes": "Called Pi Browser on its website and Pi for Mac in its repository, made by Christian Nonis and contributors and derived from Cra. Preview 21 (29 December 2026) is a developer preview for Apple silicon Macs on macOS 14 or later, signed and notarised, and its maker says to try it with a separate macOS account and sample data."
+  },
+  {
+    "name": "Plop",
+    "slug": "plop",
+    "website": "https://plopbrowser.com/",
+    "repository": null,
+    "engine": "unknown",
+    "engine_detail": null,
+    "platforms": [
+      "ios",
+      "macos"
+    ],
+    "licence": null,
+    "open_source": null,
+    "status": "active",
+    "maturity": null,
+    "price": "$2.99 on the App Store for iPhone and iPad",
+    "listed_in": [],
+    "sources": [
+      "https://plopbrowser.com/",
+      "https://plopbrowser.com/mac/",
+      "https://apps.apple.com/us/app/plop-browser/id6828029805"
+    ],
+    "checked": "2026-11-27",
+    "notes": "iPhone and iPad are on the public App Store (app id 6828029805), first released 30 October 2026, current version 1.1.9 as of 26 November 2026, priced at $2.99, requiring iOS 18.4 or later. The Mac edition is a beta download from the official site, for Apple silicon and Intel. Official pages checked do not state the engine, licence or a source repository. The Mac price is not stated on the pages checked."
+  },
+  {
     "name": "Point",
     "slug": "point",
     "website": "https://baculinivan-web.github.io/point-browser-landing/",
@@ -1083,6 +1607,85 @@
     "notes": null,
     "maturity": "beta",
     "price": "Freemium"
+  },
+  {
+    "name": "Portelon",
+    "slug": "portelon",
+    "website": "https://portelon.com/",
+    "repository": null,
+    "engine": "unknown",
+    "engine_detail": null,
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "licence": null,
+    "open_source": null,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "listed_in": [],
+    "sources": [
+      "https://portelon.com/",
+      "https://portelon.com/download",
+      "https://portelon.com/docs"
+    ],
+    "checked": "2026-12-30",
+    "notes": "Downloads are for macOS 13 or later on Apple silicon, Windows 10 or later 64-bit, and Linux (Debian, RPM and Arch packages). Official pages checked do not state the engine, licence or a public source repository, and do not mention iOS."
+  },
+  {
+    "name": "Project B",
+    "slug": "project-b",
+    "website": "https://projectb.debkosh.com/",
+    "repository": "https://github.com/debkosh/project-b",
+    "engine": "chromium",
+    "engine_detail": "Chromium content layer, unpatched",
+    "platforms": [
+      "macos",
+      "android",
+      "linux"
+    ],
+    "licence": "MIT",
+    "open_source": true,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "listed_in": [],
+    "sources": [
+      "https://projectb.debkosh.com/",
+      "https://github.com/debkosh/project-b",
+      "https://github.com/debkosh/project-b/blob/main/README.md"
+    ],
+    "checked": "2026-11-27",
+    "notes": "Official pages offer builds for Apple silicon Macs, arm64 Android (10 or newer), and arm64 Linux, the last of these labelled a beta. The site describes it as free and open source. Official pages do not offer a Windows or iOS build."
+  },
+  {
+    "name": "Quicksilver",
+    "slug": "quicksilver",
+    "website": "https://mercprojects.github.io/quicksilver/",
+    "repository": "https://github.com/MercProjects/Quicksilver",
+    "engine": "mixed",
+    "engine_detail": "Chromium (Electron) on Windows and macOS, WebKit (WebKitGTK) on Linux",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "licence": null,
+    "open_source": false,
+    "status": "active",
+    "maturity": "beta",
+    "price": null,
+    "listed_in": [],
+    "sources": [
+      "https://mercprojects.github.io/quicksilver/",
+      "https://github.com/MercProjects/Quicksilver",
+      "https://github.com/MercProjects/Quicksilver/blob/main/README.md",
+      "https://github.com/MercProjects/Quicksilver/blob/main/LICENSE"
+    ],
+    "checked": "2026-11-27",
+    "notes": "Described as a public beta. The repository uses The Metal License, Version 1.0, November 2026, which allows use and local modification but does not allow distributing modified versions, so this is not recorded as open source. Official pages do not mention iOS. Price is not stated as a paid product on the pages checked."
   },
   {
     "name": "Quo",
@@ -1380,6 +1983,31 @@
     "price": "Free"
   },
   {
+    "name": "Trailboard",
+    "slug": "trailboard",
+    "website": "https://ayushkr2003.github.io/trailboard/",
+    "repository": "https://github.com/AyushKr2003/trailboard",
+    "engine": "chromium",
+    "engine_detail": "Chromium (CEF), Rust",
+    "platforms": [
+      "linux"
+    ],
+    "licence": "Apache-2.0",
+    "open_source": true,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "listed_in": [],
+    "sources": [
+      "https://github.com/AyushKr2003/trailboard",
+      "https://github.com/AyushKr2003/trailboard/releases/tag/v0.3.0",
+      "https://ayushkr2003.github.io/trailboard/",
+      "https://www.reddit.com/r/browsers/comments/1y8hgd9/trailboard_browse_on_a_board_not_in_tabs_early/"
+    ],
+    "checked": "2026-11-30",
+    "notes": "Linux only, on Wayland and X11. Pages are cards on an infinite board instead of tabs, and links open beside the page they came from. Version 0.3.0 was released on 29 November 2026, and its maker calls it an early preview on Reddit."
+  },
+  {
     "name": "Vane",
     "slug": "vane",
     "website": "https://vane.so/",
@@ -1401,6 +2029,31 @@
     ],
     "checked": null,
     "notes": null
+  },
+  {
+    "name": "Vimma",
+    "slug": "vimma",
+    "website": "https://vimma.dev",
+    "repository": "https://github.com/vimma-browser/vimma",
+    "engine": "gecko",
+    "engine_detail": "Firefox (Gecko)",
+    "platforms": [
+      "linux",
+      "macos"
+    ],
+    "licence": "MPL-2.0",
+    "open_source": true,
+    "status": "active",
+    "maturity": "alpha",
+    "price": null,
+    "listed_in": [],
+    "sources": [
+      "https://vimma.dev",
+      "https://github.com/vimma-browser/vimma",
+      "https://github.com/vimma-browser/vimma/blob/main/README.md"
+    ],
+    "checked": "2026-11-27",
+    "notes": "Official pages list Linux x86_64 and macOS 15 or later on Apple Silicon. They do not mention Windows or iOS. Price is not stated as a paid product on the pages checked."
   },
   {
     "name": "Viola",
@@ -1550,7 +2203,9 @@
     "engine": "chromium",
     "engine_detail": "Chromium (Electron)",
     "platforms": [
-      "macos"
+      "macos",
+      "windows",
+      "linux"
     ],
     "licence": "MIT",
     "open_source": true,
@@ -1561,14 +2216,12 @@
     "sources": [
       "https://yalqen.com/",
       "https://github.com/YSamed/yalqen",
-      "https://github.com/YSamed/yalqen/releases/tag/v0.4.4",
+      "https://github.com/YSamed/yalqen/releases/tag/v0.5.35",
       "https://github.com/YSamed/yalqen/blob/main/apps/browser/CHANGELOG.md",
-      "https://github.com/YSamed/yalqen/blob/main/docs/README.md",
-      "https://github.com/YSamed/yalqen/blob/main/docs/keyboard-shortcuts.md",
-      "https://yalqen.com"
+      "https://github.com/YSamed/yalqen/blob/main/docs/README.md"
     ],
-    "checked": "2026-11-25",
-    "notes": null,
+    "checked": "2026-12-30",
+    "notes": "Windows has an unsigned x64 preview installer, and Linux has experimental x64 and arm64 AppImages. A separate iPhone and iPad app, in beta on TestFlight, connects to Yalqen on a computer.",
     "maturity": "beta",
     "price": "Free"
   },

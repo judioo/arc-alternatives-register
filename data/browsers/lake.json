@@ -1,0 +1,21 @@
+{
+  "name": "Lake",
+  "slug": "lake",
+  "website": "https://browselake.com/",
+  "repository": null,
+  "engine": "webkit",
+  "engine_detail": "WebKit (iOS)",
+  "platforms": [
+    "ios"
+  ],
+  "licence": null,
+  "open_source": null,
+  "status": "active",
+  "price": "Free",
+  "sources": [
+    "https://browselake.com/",
+    "https://apps.apple.com/us/app/lake-browser/id6833694926"
+  ],
+  "checked": "2026-12-21",
+  "notes": "Lake Browser on the App Store from ZENHIX PTY LTD, version 1.0.9 of 19 December 2026. The website says iPhone, iOS 17 or later, and the App Store listing also covers iPad. No macOS release."
+}

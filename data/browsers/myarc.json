@@ -1,0 +1,29 @@
+{
+  "name": "myArc",
+  "slug": "myarc",
+  "website": "https://myarc.dev/",
+  "repository": "https://github.com/bitbonsai/myarc",
+  "engine": "mixed",
+  "engine_detail": "Chromium on macOS and Linux, WebKit on iPadOS",
+  "platforms": [
+    "macos",
+    "linux",
+    "ios",
+    "windows"
+  ],
+  "licence": "GPL-3.0",
+  "open_source": true,
+  "status": "active",
+  "maturity": null,
+  "price": "Free",
+  "listed_in": [],
+  "sources": [
+    "https://myarc.dev/",
+    "https://myarc.dev/download/",
+    "https://myarc.dev/ipad/",
+    "https://github.com/bitbonsai/myarc",
+    "https://github.com/bitbonsai/myarc/releases/tag/v1.2.2"
+  ],
+  "checked": "2026-12-30",
+  "notes": "myArc 1.2.2 (29 December 2026) is for macOS 15 or later on Apple silicon, signed and notarised, and for Linux on x86_64 and ARM64. The iPad app is on TestFlight as Bonsai Browser for iPadOS, and Windows is listed as coming soon."
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Portelon",
+  "slug": "portelon",
+  "website": "https://portelon.com/",
+  "repository": null,
+  "engine": "unknown",
+  "engine_detail": null,
+  "platforms": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "licence": null,
+  "open_source": null,
+  "status": "active",
+  "maturity": null,
+  "price": "Free",
+  "listed_in": [],
+  "sources": [
+    "https://portelon.com/",
+    "https://portelon.com/download",
+    "https://portelon.com/docs"
+  ],
+  "checked": "2026-12-30",
+  "notes": "Downloads are for macOS 13 or later on Apple silicon, Windows 10 or later 64-bit, and Linux (Debian, RPM and Arch packages). Official pages checked do not state the engine, licence or a public source repository, and do not mention iOS."
+}

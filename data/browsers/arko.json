@@ -1,0 +1,28 @@
+{
+  "name": "Arko",
+  "slug": "arko",
+  "website": "https://mistbreak.github.io/arko/",
+  "repository": "https://github.com/MistBreak/arko",
+  "engine": "chromium",
+  "engine_detail": "Chromium, with a native interface in Rust and GPUI",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux",
+    "ios",
+    "android"
+  ],
+  "licence": "GPL-3.0",
+  "open_source": true,
+  "status": "active",
+  "price": "Free",
+  "sources": [
+    "https://mistbreak.github.io/arko/",
+    "https://mistbreak.github.io/arko/downloads/",
+    "https://github.com/MistBreak/arko",
+    "https://github.com/MistBreak/arko/blob/main/LICENSE",
+    "https://github.com/MistBreak/arko/releases/tag/v0.7.4"
+  ],
+  "checked": "2026-12-30",
+  "notes": "Arko 0.7.4 (28 December 2026) is for macOS 14 or later on Apple silicon and Intel, notarised by Apple, and for Windows and Linux. The iPhone and iPad app is on TestFlight, and Android is an APK on the releases page."
+}

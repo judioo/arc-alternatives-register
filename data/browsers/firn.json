@@ -2,22 +2,26 @@
   "name": "Firn",
   "slug": "firn",
   "website": "https://firnbrowser.com/",
-  "repository": "https://github.com/dwurgy/firn",
+  "repository": null,
   "engine": "webkit",
   "engine_detail": "WebKit",
   "platforms": [
-    "macos"
+    "macos",
+    "ios"
   ],
-  "licence": "MPL-2.0",
-  "open_source": true,
-  "status": "unknown",
+  "licence": null,
+  "open_source": null,
+  "status": "active",
+  "price": "Free",
   "listed_in": [
     "awesome-arc-alternatives"
   ],
   "sources": [
     "https://firnbrowser.com/",
-    "https://github.com/dwurgy/firn"
+    "https://firnbrowser.com/press",
+    "https://firnbrowser.com/support",
+    "https://apps.apple.com/us/app/firn-browser/id6829053602"
   ],
-  "checked": null,
-  "notes": null
+  "checked": "2026-12-30",
+  "notes": "For macOS 14 or later, and for iPhone and iPad on iOS and iPadOS 26 or later, on the App Store since 25 November 2026. Its source, under MPL-2.0 in November, is no longer public at its old address on 30 December 2026."
 }

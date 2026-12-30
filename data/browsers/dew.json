@@ -1,0 +1,25 @@
+{
+  "name": "Dew",
+  "slug": "dew",
+  "website": "https://www.dewbrowser.com/",
+  "repository": null,
+  "engine": "mixed",
+  "engine_detail": "WebKit + Chromium, side by side",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "licence": "Proprietary",
+  "open_source": false,
+  "status": "active",
+  "maturity": null,
+  "price": "Free with 500 AI credits a month, paid plans from $20 a month",
+  "listed_in": [],
+  "sources": [
+    "https://www.dewbrowser.com/",
+    "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+  ],
+  "checked": "2026-12-04",
+  "notes": "Out now for macOS 15 or later on Apple silicon. Windows and Linux are announced as coming very soon, and there is no iOS version. Not open source yet, though its maker plans to open it."
+}
