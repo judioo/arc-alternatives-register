@@ -1,0 +1,25 @@
+{
+  "name": "Arko",
+  "slug": "arko",
+  "website": "https://mistbreak.github.io/arko/",
+  "repository": "https://github.com/MistBreak/arko",
+  "engine": "chromium",
+  "engine_detail": "Chromium (Electron)",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "licence": "Apache-2.0 WITH Commons-Clause",
+  "open_source": false,
+  "status": "active",
+  "price": "Free",
+  "sources": [
+    "https://mistbreak.github.io/arko/",
+    "https://github.com/MistBreak/arko",
+    "https://github.com/MistBreak/arko/blob/main/LICENSE",
+    "https://github.com/MistBreak/arko/releases"
+  ],
+  "checked": "2026-12-03",
+  "notes": "Source is public on GitHub under Apache-2.0 with the Commons Clause, which forbids selling it. Imports Arc spaces, pinned tabs and folders from StorableSidebar.json."
+}

@@ -5,6 +5,7 @@ Arc Reborn,arc-reborn,chromium,Chromium (CEF),macos,MPL-2.0,true,active,beta,Fre
 Arcium,arcium,chromium,Chromium (fork),macos,GPL-3.0,true,active,alpha,Free,,https://github.com/dr-baker/Arcium-macOS,2026-11-25
 Ardia,ardia,mixed,Chromium + WebKit,macos,GPL-3.0,true,active,beta,Free,https://ardia.dev/,https://github.com/ardia-browser/ardia,2026-11-25
 Argus,argus,webkit,WebKit (unconfirmed),,Proprietary,false,unknown,,,https://argusbrowser.io/,,
+Arko,arko,chromium,Chromium (Electron),macos windows linux,Apache-2.0 WITH Commons-Clause,false,active,,Free,https://mistbreak.github.io/arko/,https://github.com/MistBreak/arko,2026-12-03
 Arx,arx,chromium,Chromium (fork),macos,GPL-3.0,true,active,beta,Free,https://arxbrowser.net/,https://github.com/capturecontext/arx-browser,2026-11-25
 Aside,aside,chromium,Chromium (fork),windows macos,Proprietary,false,active,stable,Freemium,https://aside.com/,,2026-11-25
 Bay,bay,mixed,"Chromium 154 (CEF 8037, ungoogled patches) with WebKit for streaming sites",macos windows linux,Apache-2.0,true,active,stable,Free,https://baybrowser.in/,https://github.com/krishkalaria12/bay,2026-11-26
