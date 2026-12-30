@@ -1,6 +1,6 @@
 # Arc Alternatives Register
 
-An open register of browsers built to carry on from [Arc](https://arc.net), which stopped working on 22 December 2026. It lists <!-- count -->81<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
+An open register of browsers built to carry on from [Arc](https://arc.net), which stopped working on 22 December 2026. It lists <!-- count -->78<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
 
 It records facts, not opinions. There are no scores or rankings here. Sites that compare browsers can build their own on top of it.
 
@@ -65,13 +65,11 @@ Not sure, or no time for a pull request? [Open an issue](../../issues/new/choose
 | Mise | Chromium (Electron) | Windows, macOS, Linux | GPL-3.0 | active | [rakosn1cek.github.io/Mise-browser](https://rakosn1cek.github.io/Mise-browser) | [Rakosn1cek/Mise-browser](https://github.com/Rakosn1cek/Mise-browser) |
 | Murshid | Chromium (Electron) | macOS, Windows, Linux | GPL-3.0-or-later | active | [murshid.one](https://murshid.one/) | [webbrain-one/webbrain/tree/main/apps/murshid](https://github.com/webbrain-one/webbrain/tree/main/apps/murshid) |
 | myArc | Chromium on macOS and Linux, WebKit on iPadOS | macOS, Linux, iOS, Windows | GPL-3.0 | active | [myarc.dev](https://myarc.dev/) | [bitbonsai/myarc](https://github.com/bitbonsai/myarc) |
-| Nez | Chromium (ungoogled-chromium) | Windows | Unknown | active | [nezbrowser.com](https://nezbrowser.com/) |  |
 | Nook | WebKit | macOS | GPL-3.0 | unknown | [browsewithnook.com](https://browsewithnook.com/) | [nook-browser/Nook](https://github.com/nook-browser/Nook) |
 | Nova Browser | Chromium on Mac (per its maker on Reddit), WebKit on iPhone and iPad | iOS, macOS, Windows, Linux, Android | Unknown | active | [browser.novaai.surf](https://browser.novaai.surf/) |  |
 | Open Arc | Chromium (Electron) | macOS, Windows, Linux | MIT | active | [jaskirat1616.github.io/open-arc](https://jaskirat1616.github.io/open-arc/) | [jaskirat1616/open-arc](https://github.com/jaskirat1616/open-arc) |
 | OpenArch | Chromium 158 (Chrome's own framework, CEF dropped in 0.4.0), WebKit for DRM streaming | macOS, iOS | MIT | active | [openarch.app](https://openarch.app/) | [dpfaffenbauer/OpenArch](https://github.com/dpfaffenbauer/OpenArch) |
 | Ora | WebKit | macOS | GPL-3.0 | unknown |  | [the-ora/browser](https://github.com/the-ora/browser) |
-| Oriel | Chromium (Electron) | Windows | MIT | active | [oriel.charstudio.app](https://oriel.charstudio.app) | [carpaaaaa/oriel](https://github.com/carpaaaaa/oriel) |
 | Orion | WebKit | macOS, iOS | Proprietary | unknown | [orionbrowser.com](https://orionbrowser.com/) |  |
 | Ortix | WebKit | macOS | Proprietary | unknown | [systembionic.com/ortix](https://systembionic.com/ortix) |  |
 | Phi | Chromium (fork) | Windows, macOS | Apache-2.0 | active | [phibrowser.com](https://phibrowser.com/) | [phibrowser/phibrowser-mac](https://github.com/phibrowser/phibrowser-mac) |
@@ -92,7 +90,6 @@ Not sure, or no time for a pull request? [Open an issue](../../issues/new/choose
 | Swell | Firefox (Gecko) | macOS, Linux | MPL-2.0 | unknown | [ivantacca.github.io/swell](https://ivantacca.github.io/swell/) | [ivantacca/swell](https://github.com/ivantacca/swell) |
 | Tangent | Chromium (fork) | Not stated | Unknown | unknown | [tangent.place](https://tangent.place/) |  |
 | Tarn | WebKit, Chromium | macOS, Windows, Linux, iOS, Android | GPL-3.0 | active | [tarnbrowser.com](https://tarnbrowser.com/) | [Quavon-dev/tarn-browser](https://github.com/Quavon-dev/tarn-browser) |
-| Trailboard | Chromium (CEF), Rust | Linux | Apache-2.0 | active | [ayushkr2003.github.io/trailboard](https://ayushkr2003.github.io/trailboard/) | [AyushKr2003/trailboard](https://github.com/AyushKr2003/trailboard) |
 | Vane | WebKit | macOS | MIT | unknown | [vane.so](https://vane.so/) | [notnaki/vane](https://github.com/notnaki/vane) |
 | Vimma | Firefox (Gecko) | Linux, macOS | MPL-2.0 | active | [vimma.dev](https://vimma.dev) | [vimma-browser/vimma](https://github.com/vimma-browser/vimma) |
 | Viola | Chromium | Windows, macOS, Linux, iOS, Android | Unknown | active | [violabrowser.com](https://violabrowser.com/) |  |
