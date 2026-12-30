@@ -11,6 +11,7 @@ Aside,aside,chromium,Chromium (fork),windows macos,Proprietary,false,active,stab
 Astraia,astraia,chromium,Chromium,macos ios windows android,Proprietary,false,active,,Free,https://astraia-browser.com/,,2026-12-30
 Bay,bay,mixed,"Chromium 154 (CEF 8037, ungoogled patches) with WebKit for streaming sites",macos windows linux,Apache-2.0,true,active,stable,Free,https://baybrowser.in/,https://github.com/krishkalaria12/bay,2026-11-26
 Blanc,blanc,chromium,Chromium (Electron),windows macos linux ios,MIT,true,active,stable,Free (optional Patron $4/mo or $30/yr),https://blanc.day/,https://github.com/bnfy/blanc,2026-11-25
+brow,brow,chromium,"Chromium (fork), built on Helium",macos,GPL-3.0,true,active,,Free,https://brow-app.github.io/,https://github.com/brow-app/brow,2026-12-30
 camber,camber,chromium,Chromium (Electron),windows macos linux,GPL-3.0,true,active,beta,Free,https://www.yuvrajangadsingh.com/camber,https://github.com/yuvrajangadsingh/camber,2026-11-25
 Clair Browser,clair-browser,chromium,"Chromium (ungoogled-chromium), with a native Swift and AppKit interface",macos,GPL-3.0,true,active,beta,,https://clairbrowser.com/,https://github.com/clairbrowser/clair,2026-12-10
 Click,click,webkit,WebKit,macos,,,unknown,,,https://clickbrowser.app/,,
