@@ -1,0 +1,29 @@
+{
+  "name": "Covenant",
+  "slug": "covenant",
+  "website": "https://covenantbrowser.com/",
+  "repository": null,
+  "engine": "mixed",
+  "engine_detail": "Gecko (Firefox ESR) on desktop, GeckoView on Android, WebKit on iOS",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux",
+    "ios",
+    "android"
+  ],
+  "licence": "Proprietary",
+  "open_source": false,
+  "status": "active",
+  "maturity": "beta",
+  "price": "Free, Cloud Sync $12 a year, Cloud Sync with VPN $60 a year",
+  "sources": [
+    "https://covenantbrowser.com/",
+    "https://covenantbrowser.com/download/",
+    "https://covenantbrowser.com/memberships/",
+    "https://covenantbrowser.com/open-source/",
+    "https://upd8.cc/p/covenant"
+  ],
+  "checked": "2026-12-21",
+  "notes": "From Kadence Labs. Desktop is a public beta, macOS on Apple silicon. The iOS and Android apps are previews, with no public App Store listing or TestFlight link found."
+}
