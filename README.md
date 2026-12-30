@@ -1,6 +1,6 @@
 # Arc Alternatives Register
 
-An open register of browsers built to carry on from [Arc](https://arc.net), which stops working on 22 December 2026. It lists <!-- count -->73<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
+An open register of browsers built to carry on from [Arc](https://arc.net), which stops working on 22 December 2026. It lists <!-- count -->74<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
 
 It records facts, not opinions. There are no scores or rankings here. Sites that compare browsers can build their own on top of it.
 
@@ -58,6 +58,7 @@ Not sure, or no time for a pull request? [Open an issue](../../issues/new/choose
 | Melon | Chromium (ungoogled-chromium) with a native Swift and AppKit interface on macOS, WebKit on iPhone | macOS, iOS | Apache-2.0 | active | [melon.surf](https://melon.surf) | [ybouane/melon](https://github.com/ybouane/melon) |
 | Meridian | Chromium (fork) | Windows, macOS | MIT | active | [meridianbrowser.app](https://meridianbrowser.app) | [Undermove/meridian-browser](https://github.com/Undermove/meridian-browser) |
 | Mise | Chromium (Electron) | Windows, macOS, Linux | GPL-3.0 | active | [rakosn1cek.github.io/Mise-browser](https://rakosn1cek.github.io/Mise-browser) | [Rakosn1cek/Mise-browser](https://github.com/Rakosn1cek/Mise-browser) |
+| Murshid | Chromium (Electron) | macOS, Windows, Linux | GPL-3.0-or-later | active | [murshid.one](https://murshid.one/) | [webbrain-one/webbrain/tree/main/apps/murshid](https://github.com/webbrain-one/webbrain/tree/main/apps/murshid) |
 | myArc | Chromium | macOS, Linux, Windows | GPL-3.0 | active | [myarc.dev](https://myarc.dev/) | [bitbonsai/myarc](https://github.com/bitbonsai/myarc) |
 | Nez | Chromium (ungoogled-chromium) | Windows | Unknown | active | [nezbrowser.com](https://nezbrowser.com/) |  |
 | Nook | WebKit | macOS | GPL-3.0 | unknown | [browsewithnook.com](https://browsewithnook.com/) | [nook-browser/Nook](https://github.com/nook-browser/Nook) |
