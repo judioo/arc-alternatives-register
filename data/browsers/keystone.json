@@ -1,0 +1,24 @@
+{
+  "name": "Keystone",
+  "slug": "keystone",
+  "website": null,
+  "repository": "https://github.com/insacc/keystone",
+  "engine": "chromium",
+  "engine_detail": "Chromium (CEF)",
+  "platforms": [
+    "macos"
+  ],
+  "licence": "MPL-2.0",
+  "open_source": true,
+  "status": "active",
+  "maturity": "pre-alpha",
+  "price": null,
+  "sources": [
+    "https://github.com/insacc/keystone",
+    "https://github.com/insacc/keystone/blob/main/LICENSE",
+    "https://github.com/insacc/keystone-releases/releases/latest",
+    "https://github.com/insacc/keystone-releases/releases/tag/v0.0.2-202612212329"
+  ],
+  "checked": "2026-12-23",
+  "notes": "Native Swift and AppKit, with web pages rendered by Chromium through CEF. Keystone 0.0.2 (22 December 2026) is a signed and notarised download for Apple silicon Macs on macOS 14 or later."
+}
