@@ -272,6 +272,33 @@
     "price": "Freemium"
   },
   {
+    "name": "Astraia",
+    "slug": "astraia",
+    "website": "https://astraia-browser.com/",
+    "repository": null,
+    "engine": "chromium",
+    "engine_detail": "Chromium",
+    "platforms": [
+      "macos",
+      "ios",
+      "windows",
+      "android"
+    ],
+    "licence": "Proprietary",
+    "open_source": false,
+    "status": "active",
+    "maturity": null,
+    "price": "Free",
+    "sources": [
+      "https://astraia-browser.com/",
+      "https://astraia-browser.com/whats-new",
+      "https://astraia-browser.com/arc-alternative",
+      "https://astraia-browser.com/from-arc"
+    ],
+    "checked": "2026-12-30",
+    "notes": "Astraia 1.0.3 for Mac (28 December 2026) needs macOS 14 or later on Apple silicon, is signed and notarised, and asks for an email sign-in the first time it opens. Its website says the iPhone app is coming to the App Store, and that iPad, Windows and Android are on the way."
+  },
+  {
     "name": "Bay",
     "slug": "bay",
     "website": "https://baybrowser.in/",
