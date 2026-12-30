@@ -192,24 +192,27 @@
     "website": "https://mistbreak.github.io/arko/",
     "repository": "https://github.com/MistBreak/arko",
     "engine": "chromium",
-    "engine_detail": "Chromium (Electron)",
+    "engine_detail": "Chromium, with a native interface in Rust and GPUI",
     "platforms": [
       "macos",
       "windows",
-      "linux"
+      "linux",
+      "ios",
+      "android"
     ],
-    "licence": "Apache-2.0 WITH Commons-Clause",
-    "open_source": false,
+    "licence": "GPL-3.0",
+    "open_source": true,
     "status": "active",
     "price": "Free",
     "sources": [
       "https://mistbreak.github.io/arko/",
+      "https://mistbreak.github.io/arko/downloads/",
       "https://github.com/MistBreak/arko",
       "https://github.com/MistBreak/arko/blob/main/LICENSE",
-      "https://github.com/MistBreak/arko/releases"
+      "https://github.com/MistBreak/arko/releases/tag/v0.7.4"
     ],
-    "checked": "2026-12-03",
-    "notes": "Source is public on GitHub under Apache-2.0 with the Commons Clause, which forbids selling it. Imports Arc spaces, pinned tabs and folders from StorableSidebar.json."
+    "checked": "2026-12-30",
+    "notes": "Arko 0.7.4 (28 December 2026) is for macOS 14 or later on Apple silicon and Intel, notarised by Apple, and for Windows and Linux. The iPhone and iPad app is on TestFlight, and Android is an APK on the releases page."
   },
   {
     "name": "Arx",
@@ -772,15 +775,15 @@
     "name": "Firn",
     "slug": "firn",
     "website": "https://firnbrowser.com/",
-    "repository": "https://github.com/dwurgy/firn",
+    "repository": null,
     "engine": "webkit",
     "engine_detail": "WebKit",
     "platforms": [
       "macos",
       "ios"
     ],
-    "licence": "MPL-2.0",
-    "open_source": true,
+    "licence": null,
+    "open_source": null,
     "status": "active",
     "price": "Free",
     "listed_in": [
@@ -788,11 +791,12 @@
     ],
     "sources": [
       "https://firnbrowser.com/",
-      "https://github.com/dwurgy/firn",
+      "https://firnbrowser.com/press",
+      "https://firnbrowser.com/support",
       "https://apps.apple.com/us/app/firn-browser/id6829053602"
     ],
-    "checked": "2026-11-27",
-    "notes": "iPhone and iPad are on the public App Store as of 25 November 2026. The homepage still also says iPhone and iPad are on the way."
+    "checked": "2026-12-30",
+    "notes": "For macOS 14 or later, and for iPhone and iPad on iOS and iPadOS 26 or later, on the App Store since 25 November 2026. Its source, under MPL-2.0 in November, is no longer public at its old address on 30 December 2026."
   },
   {
     "name": "Flecha",
@@ -1090,12 +1094,12 @@
     "sources": [
       "https://melon.surf",
       "https://github.com/ybouane/melon",
-      "https://github.com/ybouane/melon/releases/tag/v158.0.8127.36-0.9.48",
+      "https://github.com/ybouane/melon/releases/tag/v159.0.8154.112-1.0.25",
       "https://apps.apple.com/app/melon-browser/id6841329445",
       "https://www.reddit.com/r/macapps/comments/1yb1hvb/os_i_built_the_browser_i_wish_arc_had_become/"
     ],
-    "checked": "2026-12-14",
-    "notes": "Arc-style Spaces, one per project, each holding its tabs with terminals, files, notes and Claude or Codex coding agents, run on the Mac or over SSH. Apple silicon only, macOS 13 or later, no account needed. Melon Mobile for iPhone has been free on the App Store since 3 December 2026 (iOS 26 or later)."
+    "checked": "2026-12-30",
+    "notes": "Arc-style Spaces, one per project, each holding its tabs with terminals, files, notes and Claude or Codex coding agents, run on the Mac or over SSH. Apple silicon and Intel, macOS 13 or later, no account needed. Melon Mobile for iPhone has been free on the App Store since 3 December 2026 (iOS 26 or later)."
   },
   {
     "name": "Meridian",
@@ -1190,26 +1194,29 @@
     "slug": "myarc",
     "website": "https://myarc.dev/",
     "repository": "https://github.com/bitbonsai/myarc",
-    "engine": "chromium",
-    "engine_detail": "Chromium",
+    "engine": "mixed",
+    "engine_detail": "Chromium on macOS and Linux, WebKit on iPadOS",
     "platforms": [
       "macos",
       "linux",
+      "ios",
       "windows"
     ],
     "licence": "GPL-3.0",
     "open_source": true,
     "status": "active",
-    "maturity": "beta",
+    "maturity": null,
     "price": "Free",
     "listed_in": [],
     "sources": [
       "https://myarc.dev/",
+      "https://myarc.dev/download/",
+      "https://myarc.dev/ipad/",
       "https://github.com/bitbonsai/myarc",
-      "https://github.com/bitbonsai/myarc/releases/tag/v2026.12.03.1"
+      "https://github.com/bitbonsai/myarc/releases/tag/v1.2.2"
     ],
-    "checked": "2026-12-04",
-    "notes": "The macOS beta is out, an Apple silicon build. Linux is next and Windows later, and there is no iOS version. Sidebar, Spaces, pinned tabs and a command bar, with no account needed."
+    "checked": "2026-12-30",
+    "notes": "myArc 1.2.2 (29 December 2026) is for macOS 15 or later on Apple silicon, signed and notarised, and for Linux on x86_64 and ARM64. The iPad app is on TestFlight as Bonsai Browser for iPadOS, and Windows is listed as coming soon."
   },
   {
     "name": "Nez",
@@ -1617,15 +1624,15 @@
     "open_source": null,
     "status": "active",
     "maturity": null,
-    "price": "Free to browse, $10 a month with agents",
+    "price": "Free",
     "listed_in": [],
     "sources": [
       "https://portelon.com/",
       "https://portelon.com/download",
-      "https://portelon.com/pricing"
+      "https://portelon.com/docs"
     ],
-    "checked": "2026-11-27",
-    "notes": "Downloads are offered for macOS 13 or later on Apple silicon, Windows 10 or later 64-bit, and Linux x86_64 (Debian, RPM and Arch packages). Browsing is free. Agents get 30 days free with no card needed, then $10 a month covering five computers at once. Official pages checked do not state the engine, licence or a public source repository, and do not mention iOS."
+    "checked": "2026-12-30",
+    "notes": "Downloads are for macOS 13 or later on Apple silicon, Windows 10 or later 64-bit, and Linux (Debian, RPM and Arch packages). Official pages checked do not state the engine, licence or a public source repository, and do not mention iOS."
   },
   {
     "name": "Project B",
@@ -2209,14 +2216,12 @@
     "sources": [
       "https://yalqen.com/",
       "https://github.com/YSamed/yalqen",
-      "https://github.com/YSamed/yalqen/releases/tag/v0.5.2",
+      "https://github.com/YSamed/yalqen/releases/tag/v0.5.35",
       "https://github.com/YSamed/yalqen/blob/main/apps/browser/CHANGELOG.md",
-      "https://github.com/YSamed/yalqen/blob/main/docs/README.md",
-      "https://github.com/YSamed/yalqen/blob/main/docs/keyboard-shortcuts.md",
-      "https://yalqen.com"
+      "https://github.com/YSamed/yalqen/blob/main/docs/README.md"
     ],
-    "checked": "2026-11-26",
-    "notes": "Windows has an unsigned x64 preview installer. The experimental Linux AppImage is built from source.",
+    "checked": "2026-12-30",
+    "notes": "Windows has an unsigned x64 preview installer, and Linux has experimental x64 and arm64 AppImages. A separate iPhone and iPad app, in beta on TestFlight, connects to Yalqen on a computer.",
     "maturity": "beta",
     "price": "Free"
   },

@@ -1,6 +1,6 @@
 # Arc Alternatives Register
 
-An open register of browsers built to carry on from [Arc](https://arc.net), which stops working on 22 December 2026. It lists <!-- count -->81<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
+An open register of browsers built to carry on from [Arc](https://arc.net), which stopped working on 22 December 2026. It lists <!-- count -->81<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
 
 It records facts, not opinions. There are no scores or rankings here. Sites that compare browsers can build their own on top of it.
 
@@ -30,7 +30,7 @@ Not sure, or no time for a pull request? [Open an issue](../../issues/new/choose
 | Arcium | Chromium (fork) | macOS | GPL-3.0 | active |  | [dr-baker/Arcium-macOS](https://github.com/dr-baker/Arcium-macOS) |
 | Ardia | Chromium + WebKit | macOS | GPL-3.0 | active | [ardia.dev](https://ardia.dev/) | [ardia-browser/ardia](https://github.com/ardia-browser/ardia) |
 | Argus | WebKit (unconfirmed) | Not stated | Proprietary | unknown | [argusbrowser.io](https://argusbrowser.io/) |  |
-| Arko | Chromium (Electron) | macOS, Windows, Linux | Apache-2.0 WITH Commons-Clause | active | [mistbreak.github.io/arko](https://mistbreak.github.io/arko/) | [MistBreak/arko](https://github.com/MistBreak/arko) |
+| Arko | Chromium, with a native interface in Rust and GPUI | macOS, Windows, Linux, iOS, Android | GPL-3.0 | active | [mistbreak.github.io/arko](https://mistbreak.github.io/arko/) | [MistBreak/arko](https://github.com/MistBreak/arko) |
 | Arx | Chromium (fork) | macOS | GPL-3.0 | active | [arxbrowser.net](https://arxbrowser.net/) | [capturecontext/arx-browser](https://github.com/capturecontext/arx-browser) |
 | Aside | Chromium (fork) | Windows, macOS | Proprietary | active | [aside.com](https://aside.com/) |  |
 | Astraia | Chromium | macOS, iOS, Windows, Android | Proprietary | active | [astraia-browser.com](https://astraia-browser.com/) |  |
@@ -49,7 +49,7 @@ Not sure, or no time for a pull request? [Open an issue](../../issues/new/choose
 | Dew | WebKit + Chromium, side by side | macOS, Windows, Linux | Proprietary | active | [dewbrowser.com](https://www.dewbrowser.com/) |  |
 | Dia | Chromium | Windows, macOS | Proprietary | active | [diabrowser.com](https://www.diabrowser.com/) |  |
 | Faro | Chromium on macOS, WebKit on iPhone and iPad | macOS, iOS | Unknown | active | [intrapixel.com/faro](https://intrapixel.com/faro/) |  |
-| Firn | WebKit | macOS, iOS | MPL-2.0 | active | [firnbrowser.com](https://firnbrowser.com/) | [dwurgy/firn](https://github.com/dwurgy/firn) |
+| Firn | WebKit | macOS, iOS | Unknown | active | [firnbrowser.com](https://firnbrowser.com/) |  |
 | Flecha | Chromium (fork) | macOS | MIT | active | [flecha.dev](https://flecha.dev/) | [lucianodiisouza/flecha-browser](https://github.com/lucianodiisouza/flecha-browser) |
 | Flux | Chromium (fork) | macOS | MPL-2.0 | active | [flux-browser.com](https://flux-browser.com/) | [steeven-th/flux](https://github.com/steeven-th/flux) |
 | Halo | Chromium (fork) | macOS | Proprietary | active | [oxyism.com](https://oxyism.com/) |  |
@@ -64,7 +64,7 @@ Not sure, or no time for a pull request? [Open an issue](../../issues/new/choose
 | Meridian | Chromium (fork) | Windows, macOS | MIT | active | [meridianbrowser.app](https://meridianbrowser.app) | [Undermove/meridian-browser](https://github.com/Undermove/meridian-browser) |
 | Mise | Chromium (Electron) | Windows, macOS, Linux | GPL-3.0 | active | [rakosn1cek.github.io/Mise-browser](https://rakosn1cek.github.io/Mise-browser) | [Rakosn1cek/Mise-browser](https://github.com/Rakosn1cek/Mise-browser) |
 | Murshid | Chromium (Electron) | macOS, Windows, Linux | GPL-3.0-or-later | active | [murshid.one](https://murshid.one/) | [webbrain-one/webbrain/tree/main/apps/murshid](https://github.com/webbrain-one/webbrain/tree/main/apps/murshid) |
-| myArc | Chromium | macOS, Linux, Windows | GPL-3.0 | active | [myarc.dev](https://myarc.dev/) | [bitbonsai/myarc](https://github.com/bitbonsai/myarc) |
+| myArc | Chromium on macOS and Linux, WebKit on iPadOS | macOS, Linux, iOS, Windows | GPL-3.0 | active | [myarc.dev](https://myarc.dev/) | [bitbonsai/myarc](https://github.com/bitbonsai/myarc) |
 | Nez | Chromium (ungoogled-chromium) | Windows | Unknown | active | [nezbrowser.com](https://nezbrowser.com/) |  |
 | Nook | WebKit | macOS | GPL-3.0 | unknown | [browsewithnook.com](https://browsewithnook.com/) | [nook-browser/Nook](https://github.com/nook-browser/Nook) |
 | Nova Browser | Chromium on Mac (per its maker on Reddit), WebKit on iPhone and iPad | iOS, macOS, Windows, Linux, Android | Unknown | active | [browser.novaai.surf](https://browser.novaai.surf/) |  |
