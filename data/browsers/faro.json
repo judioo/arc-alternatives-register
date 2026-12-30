@@ -1,0 +1,26 @@
+{
+  "name": "Faro",
+  "slug": "faro",
+  "website": "https://intrapixel.com/faro/",
+  "repository": null,
+  "engine": "mixed",
+  "engine_detail": "Chromium on macOS, WebKit on iPhone and iPad",
+  "platforms": [
+    "macos",
+    "ios"
+  ],
+  "licence": null,
+  "open_source": null,
+  "status": "active",
+  "maturity": null,
+  "price": "Free, Faro Connect $2.99 a month or $29.99 a year",
+  "listed_in": [],
+  "sources": [
+    "https://intrapixel.com/faro/",
+    "https://apps.apple.com/us/app/faro-browser/id6826882539",
+    "https://www.reddit.com/r/ArcBrowser/comments/1yc5pcs/faro_an_arc_and_arc_search_ios_replacement_app/",
+    "https://developer.apple.com/app-store/review/guidelines/#2.5.6"
+  ],
+  "checked": "2026-12-10",
+  "notes": "Made by Hernan Rosario (IntraPixel). The Mac app needs Apple silicon and macOS 14 or later. The iPhone and iPad app has been on the App Store since 14 November 2026."
+}
