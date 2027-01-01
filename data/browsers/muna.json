@@ -1,0 +1,29 @@
+{
+  "name": "Muna",
+  "slug": "muna",
+  "website": "https://muna.byfluid.studio/en",
+  "repository": null,
+  "engine": "webkit",
+  "engine_detail": "WebKit",
+  "platforms": [
+    "macos",
+    "ios",
+    "windows"
+  ],
+  "licence": null,
+  "open_source": null,
+  "status": "active",
+  "maturity": "beta",
+  "price": "Free",
+  "listed_in": [
+    "awesome-arc-alternatives"
+  ],
+  "sources": [
+    "https://muna.byfluid.studio/en",
+    "https://muna.byfluid.studio/en/terms",
+    "https://apps.apple.com/us/app/muna-browser/id6847270470",
+    "https://byfluid.studio/"
+  ],
+  "checked": "2027-01-01",
+  "notes": "Made by Fluid Studio. The Mac app is a beta for macOS 15.4 or later on Apple silicon and Intel, the iPhone and iPad app has been on the App Store as Muna Browser since 21 December 2026 (seller Alessandro Messina, iOS and iPadOS 26 or later), and Windows is listed as coming."
+}
