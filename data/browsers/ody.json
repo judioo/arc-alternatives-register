@@ -1,0 +1,29 @@
+{
+  "name": "Ody",
+  "slug": "ody",
+  "website": "https://odybrowser.com/",
+  "repository": "https://github.com/odybrowser/ody",
+  "engine": "chromium",
+  "engine_detail": "Chromium, with a native interface in AppKit and SwiftUI",
+  "platforms": [
+    "macos"
+  ],
+  "licence": "BSD-3-Clause",
+  "open_source": true,
+  "status": "active",
+  "maturity": null,
+  "price": null,
+  "listed_in": [
+    "awesome-arc-alternatives"
+  ],
+  "sources": [
+    "https://odybrowser.com/",
+    "https://github.com/odybrowser/ody",
+    "https://github.com/odybrowser/ody/blob/v1.3.0/LICENSE",
+    "https://github.com/odybrowser/ody/blob/v1.3.0/docs/architecture/ui/README.mdx",
+    "https://github.com/odybrowser/ody/releases/tag/v1.3.0",
+    "https://github.com/odybrowser/ody/releases/tag/v1.0.0"
+  ],
+  "checked": "2027-01-01",
+  "notes": "Ody 1.3.0 (31 December 2026) is for macOS 14 or later on Apple silicon, and 1.0.0 (23 December 2026) was the first release signed and notarised by Apple. No iPhone or iPad app was found: Handoff opens a page from an iPhone or iPad in Ody on the Mac."
+}
