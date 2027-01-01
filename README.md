@@ -1,6 +1,6 @@
 # Arc Alternatives Register
 
-An open register of browsers built to carry on from [Arc](https://arc.net), which stopped working on 22 December 2026. It lists <!-- count -->78<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
+An open register of browsers built to carry on from [Arc](https://arc.net), which stopped working on 22 December 2026. It lists <!-- count -->79<!-- /count --> browsers, with the facts anyone can check: engine, platforms, licence, status, website and source code.
 
 It records facts, not opinions. There are no scores or rankings here. Sites that compare browsers can build their own on top of it.
 
@@ -67,6 +67,7 @@ Not sure, or no time for a pull request? [Open an issue](../../issues/new/choose
 | myArc | Chromium on macOS and Linux, WebKit on iPadOS | macOS, Linux, iOS, Windows | GPL-3.0 | active | [myarc.dev](https://myarc.dev/) | [bitbonsai/myarc](https://github.com/bitbonsai/myarc) |
 | Nook | WebKit | macOS | GPL-3.0 | unknown | [browsewithnook.com](https://browsewithnook.com/) | [nook-browser/Nook](https://github.com/nook-browser/Nook) |
 | Nova Browser | Chromium on Mac (per its maker on Reddit), WebKit on iPhone and iPad | iOS, macOS, Windows, Linux, Android | Unknown | active | [browser.novaai.surf](https://browser.novaai.surf/) |  |
+| Ody | Chromium, with a native interface in AppKit and SwiftUI | macOS | BSD-3-Clause | active | [odybrowser.com](https://odybrowser.com/) | [odybrowser/ody](https://github.com/odybrowser/ody) |
 | Open Arc | Chromium (Electron) | macOS, Windows, Linux | MIT | active | [jaskirat1616.github.io/open-arc](https://jaskirat1616.github.io/open-arc/) | [jaskirat1616/open-arc](https://github.com/jaskirat1616/open-arc) |
 | OpenArch | Chromium 158 (Chrome's own framework, CEF dropped in 0.4.0), WebKit for DRM streaming | macOS, iOS | MIT | active | [openarch.app](https://openarch.app/) | [dpfaffenbauer/OpenArch](https://github.com/dpfaffenbauer/OpenArch) |
 | Ora | WebKit | macOS | GPL-3.0 | unknown |  | [the-ora/browser](https://github.com/the-ora/browser) |
