@@ -38,6 +38,7 @@ Magnetite,magnetite,chromium,Chromium (CEF),windows macos linux,EUPL-1.2,true,ac
 Melon,melon,mixed,"Chromium (ungoogled-chromium) with a native Swift and AppKit interface on macOS, WebKit on iPhone",macos ios,Apache-2.0,true,active,,Free,https://melon.surf,https://github.com/ybouane/melon,2026-12-30
 Meridian,meridian,chromium,Chromium (fork),windows macos,MIT,true,active,beta,Free,https://meridianbrowser.app,https://github.com/Undermove/meridian-browser,2026-11-25
 Mise,mise,chromium,Chromium (Electron),windows macos linux,GPL-3.0,true,active,beta,Free,https://rakosn1cek.github.io/Mise-browser,https://github.com/Rakosn1cek/Mise-browser,2026-11-25
+Muna,muna,webkit,WebKit,macos ios windows,,,active,beta,Free,https://muna.byfluid.studio/en,,2027-01-01
 Murshid,murshid,chromium,Chromium (Electron),macos windows linux,GPL-3.0-or-later,true,active,,Free,https://murshid.one/,https://github.com/webbrain-one/webbrain/tree/main/apps/murshid,2026-12-21
 myArc,myarc,mixed,"Chromium on macOS and Linux, WebKit on iPadOS",macos linux ios windows,GPL-3.0,true,active,,Free,https://myarc.dev/,https://github.com/bitbonsai/myarc,2026-12-30
 Nook,nook,webkit,WebKit,macos,GPL-3.0,true,unknown,,,https://browsewithnook.com/,https://github.com/nook-browser/Nook,
